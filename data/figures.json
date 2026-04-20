@@ -1,0 +1,5137 @@
+{
+  "figures": [
+    {
+      "name": "Plato",
+      "birth_year": -428,
+      "death_year": -348,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Platonism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 2
+        }
+      ],
+      "era": "Ancient Greece",
+      "influences": [
+        "Socrates",
+        "Parmenides",
+        "Pythagoras"
+      ],
+      "influenced": [
+        "Aristotle",
+        "Plotinus",
+        "Augustine",
+        "Whitehead"
+      ],
+      "key_works": [
+        "The Republic",
+        "Symposium",
+        "Phaedo",
+        "Meno",
+        "Timaeus"
+      ],
+      "brief": "Athenian philosopher who founded the Academy and articulated the theory of Forms — that abstract universals are more real than sensory particulars. His dialogues shaped virtually all subsequent Western philosophy."
+    },
+    {
+      "name": "Aristotle",
+      "birth_year": -384,
+      "death_year": -322,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Aristotelianism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 2
+        }
+      ],
+      "era": "Ancient Greece",
+      "influences": [
+        "Plato",
+        "Socrates"
+      ],
+      "influenced": [
+        "Thomas Aquinas",
+        "Averroes",
+        "Marx",
+        "MacIntyre"
+      ],
+      "key_works": [
+        "Nicomachean Ethics",
+        "Politics",
+        "Metaphysics",
+        "Poetics",
+        "Organon"
+      ],
+      "brief": "Student of Plato who founded empirical inquiry and systematic logic. His teleological framework — everything has a natural end — dominated Western thought for 2,000 years and was revived by medieval scholasticism."
+    },
+    {
+      "name": "Socrates",
+      "birth_year": -470,
+      "death_year": -399,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Aristotelianism",
+          "confidence": 1
+        }
+      ],
+      "era": "Ancient Greece",
+      "influences": [],
+      "influenced": [
+        "Plato",
+        "Xenophon",
+        "Antisthenes"
+      ],
+      "key_works": [
+        "(wrote nothing; known through Plato's dialogues)"
+      ],
+      "brief": "Athenian philosopher who practiced dialectical questioning (the Socratic method) to expose ignorance and pursue moral knowledge. His execution for impiety and corrupting youth made him philosophy's founding martyr."
+    },
+    {
+      "name": "Marcus Aurelius",
+      "birth_year": 121,
+      "death_year": 180,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Stoicism",
+          "confidence": 3
+        }
+      ],
+      "era": "Roman Empire",
+      "influences": [
+        "Epictetus",
+        "Zeno of Citium"
+      ],
+      "influenced": [
+        "Modern Stoicism",
+        "Ryan Holiday"
+      ],
+      "key_works": [
+        "Meditations"
+      ],
+      "brief": "Roman Emperor and Stoic philosopher whose private journal, Meditations, became one of history's most read texts on duty, virtue, and equanimity in the face of suffering."
+    },
+    {
+      "name": "Thomas Aquinas",
+      "birth_year": 1225,
+      "death_year": 1274,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Scholasticism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Aristotelianism",
+          "confidence": 2
+        }
+      ],
+      "era": "Medieval",
+      "influences": [
+        "Aristotle",
+        "Augustine",
+        "Avicenna",
+        "Averroes"
+      ],
+      "influenced": [
+        "Catholic philosophy",
+        "Natural law theory"
+      ],
+      "key_works": [
+        "Summa Theologica",
+        "Summa Contra Gentiles"
+      ],
+      "brief": "Dominican friar who synthesized Aristotelian philosophy with Christian theology, establishing the framework of natural law and demonstrating that faith and reason are compatible — the foundation of Catholic intellectual tradition."
+    },
+    {
+      "name": "Avicenna",
+      "birth_year": 980,
+      "death_year": 1037,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Islamic Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Aristotelianism",
+          "confidence": 2
+        }
+      ],
+      "era": "Medieval Islamic Golden Age",
+      "influences": [
+        "Aristotle",
+        "Al-Farabi",
+        "Plotinus"
+      ],
+      "influenced": [
+        "Thomas Aquinas",
+        "Duns Scotus",
+        "Averroes"
+      ],
+      "key_works": [
+        "The Book of Healing",
+        "The Canon of Medicine"
+      ],
+      "brief": "Persian polymath who produced the most influential synthesis of Aristotle with Islamic thought. His floating man thought experiment anticipated Descartes' cogito by 600 years."
+    },
+    {
+      "name": "René Descartes",
+      "birth_year": 1596,
+      "death_year": 1650,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Rationalism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early Modern",
+      "influences": [
+        "Plato",
+        "Augustine",
+        "Scholasticism"
+      ],
+      "influenced": [
+        "Spinoza",
+        "Leibniz",
+        "Kant",
+        "Husserl"
+      ],
+      "key_works": [
+        "Meditations on First Philosophy",
+        "Discourse on Method",
+        "Principles of Philosophy"
+      ],
+      "brief": "French philosopher who established radical doubt as the foundation of knowledge ('Cogito ergo sum'), inaugurated modern epistemology, and created the mind-body problem through Cartesian dualism."
+    },
+    {
+      "name": "Baruch Spinoza",
+      "birth_year": 1632,
+      "death_year": 1677,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Rationalism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early Modern",
+      "influences": [
+        "Descartes",
+        "Maimonides",
+        "Hobbes"
+      ],
+      "influenced": [
+        "Hegel",
+        "Nietzsche",
+        "Deleuze",
+        "Einstein"
+      ],
+      "key_works": [
+        "Ethics",
+        "Theologico-Political Treatise",
+        "Tractatus Politicus"
+      ],
+      "brief": "Dutch-Jewish philosopher excommunicated for his pantheism ('God or Nature'). His geometric method in ethics and monist metaphysics influenced German Idealism, and he is a touchstone for secular thinkers."
+    },
+    {
+      "name": "John Locke",
+      "birth_year": 1632,
+      "death_year": 1704,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Empiricism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Liberalism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Contract Theory",
+          "confidence": 3
+        }
+      ],
+      "era": "Early Modern",
+      "influences": [
+        "Francis Bacon",
+        "Thomas Hobbes",
+        "René Descartes"
+      ],
+      "influenced": [
+        "David Hume",
+        "Rousseau",
+        "Jefferson",
+        "Kant",
+        "Voltaire"
+      ],
+      "key_works": [
+        "Two Treatises of Government",
+        "An Essay Concerning Human Understanding",
+        "A Letter Concerning Toleration"
+      ],
+      "brief": "English philosopher who argued the mind begins as a blank slate and that government derives legitimacy only from consent of the governed. His natural rights theory (life, liberty, property) directly shaped the American founding."
+    },
+    {
+      "name": "David Hume",
+      "birth_year": 1711,
+      "death_year": 1776,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Empiricism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Pyrrhonism",
+          "confidence": 2
+        }
+      ],
+      "era": "Enlightenment",
+      "influences": [
+        "John Locke",
+        "George Berkeley",
+        "Francis Hutcheson"
+      ],
+      "influenced": [
+        "Kant",
+        "Darwin",
+        "Mill",
+        "Russell",
+        "logical positivists"
+      ],
+      "key_works": [
+        "A Treatise of Human Nature",
+        "An Enquiry Concerning Human Understanding",
+        "Dialogues Concerning Natural Religion"
+      ],
+      "brief": "Scottish philosopher who pushed empiricism to its skeptical limits: causation is habit not necessity, the self is a bundle of perceptions, and reason is the slave of the passions. He 'awoke Kant from dogmatic slumber.'"
+    },
+    {
+      "name": "Immanuel Kant",
+      "birth_year": 1724,
+      "death_year": 1804,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Kantian Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Deontological Ethics",
+          "confidence": 3
+        }
+      ],
+      "era": "Enlightenment",
+      "influences": [
+        "Hume",
+        "Leibniz",
+        "Rousseau",
+        "Newton"
+      ],
+      "influenced": [
+        "Hegel",
+        "Schopenhauer",
+        "Nietzsche",
+        "Rawls",
+        "Habermas"
+      ],
+      "key_works": [
+        "Critique of Pure Reason",
+        "Groundwork of the Metaphysics of Morals",
+        "Critique of Practical Reason",
+        "Critique of Judgement"
+      ],
+      "brief": "German philosopher who effected a 'Copernican revolution' in epistemology: the mind structures experience rather than passively receiving it. His categorical imperative — act only on maxims you could will to be universal laws — remains the foundation of deontological ethics."
+    },
+    {
+      "name": "G.W.F. Hegel",
+      "birth_year": 1770,
+      "death_year": 1831,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "German Idealism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Conservatism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Kant",
+        "Fichte",
+        "Schelling",
+        "Aristotle"
+      ],
+      "influenced": [
+        "Marx",
+        "Kierkegaard",
+        "Nietzsche",
+        "Heidegger",
+        "Sartre",
+        "Kojève"
+      ],
+      "key_works": [
+        "Phenomenology of Spirit",
+        "Science of Logic",
+        "Philosophy of Right",
+        "Philosophy of History"
+      ],
+      "brief": "German idealist who argued reality is the self-unfolding of Geist (Spirit or Mind) through dialectical contradiction (thesis-antithesis-synthesis). His philosophy of history as the progress of freedom influenced both Marx and conservative nationalism."
+    },
+    {
+      "name": "Karl Marx",
+      "birth_year": 1818,
+      "death_year": 1883,
+      "domains": [
+        "Philosophy",
+        "Political Science",
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "German Idealism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 3
+        },
+        {
+          "domain": "Economics",
+          "name": "Marxist Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Hegel",
+        "Feuerbach",
+        "Adam Smith",
+        "Ricardo",
+        "Saint-Simon"
+      ],
+      "influenced": [
+        "Lenin",
+        "Gramsci",
+        "Althusser",
+        "Frankfurt School",
+        "most 20th-century revolutions"
+      ],
+      "key_works": [
+        "The Communist Manifesto",
+        "Das Kapital",
+        "Economic and Philosophic Manuscripts of 1844",
+        "The German Ideology"
+      ],
+      "brief": "German philosopher and economist who turned Hegel's idealism on its head: it is material conditions — the mode of production — that determine consciousness, not the reverse. History is driven by class struggle; capitalism contains the seeds of its own destruction."
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "birth_year": 1844,
+      "death_year": 1900,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Nietzschean Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Schopenhauer",
+        "Wagner",
+        "Emerson",
+        "Heraclitus"
+      ],
+      "influenced": [
+        "Heidegger",
+        "Sartre",
+        "Foucault",
+        "Derrida",
+        "Freud",
+        "D.H. Lawrence",
+        "Kafka"
+      ],
+      "key_works": [
+        "Thus Spoke Zarathustra",
+        "Beyond Good and Evil",
+        "On the Genealogy of Morality",
+        "The Birth of Tragedy",
+        "The Gay Science"
+      ],
+      "brief": "German philosopher who declared the death of God and diagnosed nihilism as Western civilization's deepest crisis. He proposed the Übermensch, perspectivism, and the will to power as alternatives — influencing existentialism, poststructuralism, and the far right in equal measure."
+    },
+    {
+      "name": "Søren Kierkegaard",
+      "birth_year": 1813,
+      "death_year": 1855,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 3
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Hegel",
+        "Socrates",
+        "Luther"
+      ],
+      "influenced": [
+        "Heidegger",
+        "Sartre",
+        "Camus",
+        "Barth",
+        "Kafka"
+      ],
+      "key_works": [
+        "Either/Or",
+        "Fear and Trembling",
+        "Concluding Unscientific Postscript",
+        "The Sickness Unto Death"
+      ],
+      "brief": "Danish philosopher considered the first existentialist. He attacked Hegel's system as an evasion of the individual's concrete, anxious existence, and described three stages of life: the aesthetic, the ethical, and the religious (the 'leap of faith')."
+    },
+    {
+      "name": "Arthur Schopenhauer",
+      "birth_year": 1788,
+      "death_year": 1860,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "German Idealism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Kant",
+        "Plato",
+        "Upanishads",
+        "Buddhism"
+      ],
+      "influenced": [
+        "Nietzsche",
+        "Freud",
+        "Wittgenstein",
+        "Wagner",
+        "Beckett"
+      ],
+      "key_works": [
+        "The World as Will and Representation"
+      ],
+      "brief": "German pessimist philosopher who argued the world is driven by a blind, irrational Will — endless striving without purpose. Salvation lies in aesthetic experience, compassion, and ascetic denial of the will. His pessimism shaped Nietzsche, Freud, and literary modernism."
+    },
+    {
+      "name": "Edmund Husserl",
+      "birth_year": 1859,
+      "death_year": 1938,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Descartes",
+        "Brentano",
+        "Kant"
+      ],
+      "influenced": [
+        "Heidegger",
+        "Sartre",
+        "Merleau-Ponty",
+        "Derrida",
+        "Levinas"
+      ],
+      "key_works": [
+        "Logical Investigations",
+        "Ideas I",
+        "Cartesian Meditations"
+      ],
+      "brief": "German philosopher who founded phenomenology — the rigorous study of consciousness and its structures. His method of 'bracketing' (epoché) the natural attitude to describe pure experience influenced nearly all 20th-century continental philosophy."
+    },
+    {
+      "name": "Martin Heidegger",
+      "birth_year": 1889,
+      "death_year": 1976,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Husserl",
+        "Aristotle",
+        "Nietzsche",
+        "Dilthey"
+      ],
+      "influenced": [
+        "Sartre",
+        "Derrida",
+        "Foucault",
+        "Gadamer",
+        "Arendt"
+      ],
+      "key_works": [
+        "Being and Time",
+        "Introduction to Metaphysics",
+        "The Question Concerning Technology"
+      ],
+      "brief": "German philosopher who posed the 'question of Being' anew, describing Dasein (human existence) as always-already thrown into a world, oriented toward death. His later critique of modern technology as 'enframing' nature is prescient. Controversially a member of the Nazi party."
+    },
+    {
+      "name": "Jean-Paul Sartre",
+      "birth_year": 1905,
+      "death_year": 1980,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Marxism",
+          "confidence": 2
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Heidegger",
+        "Husserl",
+        "Hegel",
+        "Marx"
+      ],
+      "influenced": [
+        "Beauvoir",
+        "Fanon",
+        "postcolonial theory"
+      ],
+      "key_works": [
+        "Being and Nothingness",
+        "Existentialism is a Humanism",
+        "Nausea",
+        "No Exit",
+        "Critique of Dialectical Reason"
+      ],
+      "brief": "French philosopher and novelist whose formula 'existence precedes essence' defined postwar existentialism. He argued that humans are radically free and therefore absolutely responsible — there is no human nature to blame. Later synthesized existentialism with Marxism."
+    },
+    {
+      "name": "Simone de Beauvoir",
+      "birth_year": 1908,
+      "death_year": 1986,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Sartre",
+        "Hegel",
+        "Husserl"
+      ],
+      "influenced": [
+        "Second-wave feminism",
+        "Judith Butler"
+      ],
+      "key_works": [
+        "The Second Sex",
+        "The Ethics of Ambiguity",
+        "She Came to Stay"
+      ],
+      "brief": "French existentialist philosopher and feminist whose declaration 'One is not born, but rather becomes, a woman' launched modern feminist theory. She applied existentialist freedom to women's oppression, showing how 'the Other' is socially constructed."
+    },
+    {
+      "name": "Albert Camus",
+      "birth_year": 1913,
+      "death_year": 1960,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Kierkegaard",
+        "Nietzsche",
+        "Dostoevsky",
+        "Kafka"
+      ],
+      "influenced": [
+        "postwar French literature",
+        "humanism"
+      ],
+      "key_works": [
+        "The Stranger",
+        "The Myth of Sisyphus",
+        "The Plague",
+        "The Rebel"
+      ],
+      "brief": "French-Algerian writer and philosopher who articulated the Absurd: the conflict between human desire for meaning and the universe's silence. Unlike Sartre, he refused political violence as a solution and championed revolt without despair."
+    },
+    {
+      "name": "Michel Foucault",
+      "birth_year": 1926,
+      "death_year": 1984,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Post-Structuralism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Structuralism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Nietzsche",
+        "Heidegger",
+        "Bachelard",
+        "Canguilhem"
+      ],
+      "influenced": [
+        "Judith Butler",
+        "Edward Said",
+        "postcolonial theory",
+        "queer theory"
+      ],
+      "key_works": [
+        "Discipline and Punish",
+        "The History of Sexuality",
+        "Madness and Civilization",
+        "The Order of Things"
+      ],
+      "brief": "French philosopher who traced how power operates through knowledge, discourse, and institutions — the prison, the clinic, the asylum. His genealogical method (borrowed from Nietzsche) showed that what counts as truth is always tied to regimes of power."
+    },
+    {
+      "name": "Jacques Derrida",
+      "birth_year": 1930,
+      "death_year": 2004,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Post-Structuralism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Postmodernism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Saussure",
+        "Husserl",
+        "Heidegger",
+        "Freud",
+        "Lévi-Strauss"
+      ],
+      "influenced": [
+        "literary theory",
+        "postcolonial studies",
+        "queer theory"
+      ],
+      "key_works": [
+        "Of Grammatology",
+        "Writing and Difference",
+        "Speech and Phenomena"
+      ],
+      "brief": "Algerian-French philosopher who developed deconstruction: all texts undermine themselves, revealing hidden contradictions in the oppositions (presence/absence, speech/writing) they depend on. His work transformed literary theory but drew fierce criticism for obscurantism."
+    },
+    {
+      "name": "Ludwig Wittgenstein",
+      "birth_year": 1889,
+      "death_year": 1951,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Analytic Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Philosophy of Language",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Frege",
+        "Russell",
+        "Schopenhauer"
+      ],
+      "influenced": [
+        "logical positivists",
+        "ordinary language philosophy",
+        "Rorty"
+      ],
+      "key_works": [
+        "Tractatus Logico-Philosophicus",
+        "Philosophical Investigations"
+      ],
+      "brief": "Austrian-British philosopher who wrote two essentially opposed masterworks. The Tractatus argued language pictures facts and what cannot be said must be passed over in silence. The Investigations overturned this: meaning is use, embedded in 'forms of life.'"
+    },
+    {
+      "name": "Bertrand Russell",
+      "birth_year": 1872,
+      "death_year": 1970,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Analytic Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Empiricism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Frege",
+        "Moore",
+        "Leibniz"
+      ],
+      "influenced": [
+        "Wittgenstein",
+        "logical positivism",
+        "philosophy of mathematics"
+      ],
+      "key_works": [
+        "Principia Mathematica",
+        "The Problems of Philosophy",
+        "Why I Am Not a Christian"
+      ],
+      "brief": "British philosopher, logician, and social critic who co-founded analytic philosophy and mathematical logic. A lifelong campaigner for liberalism, pacifism, and nuclear disarmament, he won the Nobel Prize in Literature in 1950."
+    },
+    {
+      "name": "John Rawls",
+      "birth_year": 1921,
+      "death_year": 2002,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Political Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Liberalism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Kant",
+        "Rousseau",
+        "Locke",
+        "Mill"
+      ],
+      "influenced": [
+        "Dworkin",
+        "Cohen",
+        "Habermas",
+        "contemporary liberal theory"
+      ],
+      "key_works": [
+        "A Theory of Justice",
+        "Political Liberalism",
+        "The Law of Peoples"
+      ],
+      "brief": "American philosopher whose A Theory of Justice revived political philosophy. Behind a 'veil of ignorance,' rational agents would choose principles of equal liberty and difference (inequalities permitted only if they benefit the least advantaged) — the most influential liberal theory of the 20th century."
+    },
+    {
+      "name": "Robert Nozick",
+      "birth_year": 1938,
+      "death_year": 2002,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Political Philosophy",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Libertarianism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Locke",
+        "Kant",
+        "Hayek"
+      ],
+      "influenced": [
+        "libertarian political philosophy"
+      ],
+      "key_works": [
+        "Anarchy, State, and Utopia",
+        "The Examined Life",
+        "Philosophical Explanations"
+      ],
+      "brief": "American philosopher who wrote the libertarian response to Rawls: taxation is forced labor, the minimal state is the only just state, and patterned distributions violate individual rights. His Wilt Chamberlain argument against redistribution is a libertarian classic."
+    },
+    {
+      "name": "Jürgen Habermas",
+      "birth_year": 1929,
+      "death_year": null,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Critical Theory / Frankfurt School",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Marx",
+        "Weber",
+        "Adorno",
+        "Horkheimer",
+        "Mead",
+        "Rawls"
+      ],
+      "influenced": [
+        "deliberative democracy theory",
+        "discourse ethics"
+      ],
+      "key_works": [
+        "The Theory of Communicative Action",
+        "The Structural Transformation of the Public Sphere",
+        "Between Facts and Norms"
+      ],
+      "brief": "German philosopher of the Frankfurt School's second generation who replaced critique of domination with a theory of communicative rationality: legitimate norms emerge from unconstrained discourse. He is the foremost defender of Enlightenment rationalism against postmodernism."
+    },
+    {
+      "name": "Hannah Arendt",
+      "birth_year": 1906,
+      "death_year": 1975,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Heidegger",
+        "Jaspers",
+        "Kant",
+        "Aristotle"
+      ],
+      "influenced": [
+        "republican theory",
+        "totalitarianism studies",
+        "feminist political theory"
+      ],
+      "key_works": [
+        "The Origins of Totalitarianism",
+        "The Human Condition",
+        "Eichmann in Jerusalem",
+        "On Revolution"
+      ],
+      "brief": "German-American political philosopher who analyzed totalitarianism, the 'banality of evil' (Eichmann), and the distinction between labor/work/action. Her concept of 'natality' — human capacity to begin anew — is the foundation of a politics of freedom."
+    },
+    {
+      "name": "Thomas Hobbes",
+      "birth_year": 1588,
+      "death_year": 1679,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Absolutism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Contract Theory",
+          "confidence": 3
+        }
+      ],
+      "era": "Early Modern",
+      "influences": [
+        "Thucydides",
+        "Galileo",
+        "Bacon"
+      ],
+      "influenced": [
+        "Locke",
+        "Rousseau",
+        "Schmitt",
+        "realism in IR"
+      ],
+      "key_works": [
+        "Leviathan",
+        "De Cive",
+        "De Corpore"
+      ],
+      "brief": "English philosopher who argued that without a sovereign power, life would be 'solitary, poor, nasty, brutish, and short.' The social contract transfers natural rights to the sovereign in exchange for security — the foundation of modern political realism."
+    },
+    {
+      "name": "Jean-Jacques Rousseau",
+      "birth_year": 1712,
+      "death_year": 1778,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Social Contract Theory",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 2
+        }
+      ],
+      "era": "Enlightenment",
+      "influences": [
+        "Locke",
+        "Montesquieu",
+        "Plato"
+      ],
+      "influenced": [
+        "Kant",
+        "French Revolution",
+        "Romanticism",
+        "Marx",
+        "nationalism"
+      ],
+      "key_works": [
+        "The Social Contract",
+        "Discourse on Inequality",
+        "Emile",
+        "Confessions"
+      ],
+      "brief": "Swiss-French philosopher who argued humans are naturally good but corrupted by society. His concept of the 'general will' — what the people as a whole truly will — influenced democratic theory, Romanticism, and revolutionary politics alike."
+    },
+    {
+      "name": "Edmund Burke",
+      "birth_year": 1729,
+      "death_year": 1797,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Conservatism",
+          "confidence": 3
+        }
+      ],
+      "era": "Enlightenment",
+      "influences": [
+        "Cicero",
+        "Montesquieu",
+        "Locke"
+      ],
+      "influenced": [
+        "conservative thought",
+        "Oakeshott",
+        "Scruton",
+        "Hayek"
+      ],
+      "key_works": [
+        "Reflections on the Revolution in France",
+        "A Philosophical Enquiry into the Sublime and Beautiful"
+      ],
+      "brief": "Irish-British statesman and philosopher who invented modern conservatism in reaction to the French Revolution. He argued that society is a compact between the dead, the living, and the unborn — abstract reason cannot substitute for accumulated tradition and organic institutions."
+    },
+    {
+      "name": "Adam Smith",
+      "birth_year": 1723,
+      "death_year": 1790,
+      "domains": [
+        "Economics",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Classical Economics",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Empiricism",
+          "confidence": 2
+        }
+      ],
+      "era": "Enlightenment",
+      "influences": [
+        "David Hume",
+        "Francis Hutcheson",
+        "Mandeville"
+      ],
+      "influenced": [
+        "Ricardo",
+        "Marx",
+        "Marshall",
+        "Keynes",
+        "every subsequent economist"
+      ],
+      "key_works": [
+        "The Wealth of Nations",
+        "The Theory of Moral Sentiments"
+      ],
+      "brief": "Scottish moral philosopher who founded modern economics. His 'invisible hand' — self-interest coordinated by markets — produces social welfare without central direction. But his full system includes moral sentiments, sympathy, and skepticism of merchant power."
+    },
+    {
+      "name": "David Ricardo",
+      "birth_year": 1772,
+      "death_year": 1823,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Classical Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 19th Century",
+      "influences": [
+        "Adam Smith",
+        "Malthus"
+      ],
+      "influenced": [
+        "Marx",
+        "Keynes",
+        "comparative advantage theory"
+      ],
+      "key_works": [
+        "Principles of Political Economy and Taxation"
+      ],
+      "brief": "British economist who formalized classical economics: the labor theory of value, the law of comparative advantage (countries benefit from specializing even if less productive in all goods), and the theory of rent — all foundational to subsequent economics."
+    },
+    {
+      "name": "John Maynard Keynes",
+      "birth_year": 1883,
+      "death_year": 1946,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Keynesian Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Marshall",
+        "Moore",
+        "Malthus",
+        "Wicksell"
+      ],
+      "influenced": [
+        "Samuelson",
+        "Galbraith",
+        "Minsky",
+        "post-WWII economic policy"
+      ],
+      "key_works": [
+        "The General Theory of Employment, Interest and Money",
+        "A Tract on Monetary Reform",
+        "The Economic Consequences of the Peace"
+      ],
+      "brief": "British economist whose General Theory overturned classical economics after the Great Depression. Markets can remain stuck in unemployment equilibria; government spending can restore full employment. He shaped the postwar welfare state and the Bretton Woods system."
+    },
+    {
+      "name": "Friedrich Hayek",
+      "birth_year": 1899,
+      "death_year": 1992,
+      "domains": [
+        "Economics",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Austrian School",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Liberalism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Libertarianism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Mises",
+        "Menger",
+        "Hume",
+        "Burke"
+      ],
+      "influenced": [
+        "Thatcher",
+        "Reagan",
+        "neoliberalism",
+        "Nozick",
+        "Friedman"
+      ],
+      "key_works": [
+        "The Road to Serfdom",
+        "The Constitution of Liberty",
+        "Prices and Production",
+        "The Fatal Conceit"
+      ],
+      "brief": "Austrian-British economist and social philosopher who argued that prices aggregate dispersed knowledge no central planner can possess. Planning leads inevitably to tyranny. His ideas were marginalized mid-century, then triumphed under Thatcher and Reagan."
+    },
+    {
+      "name": "Milton Friedman",
+      "birth_year": 1912,
+      "death_year": 2006,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Chicago School / Monetarism",
+          "confidence": 3
+        },
+        {
+          "domain": "Economics",
+          "name": "Neoclassical Economics",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Hayek",
+        "Knight",
+        "Viner",
+        "Simons"
+      ],
+      "influenced": [
+        "Thatcher",
+        "Reagan",
+        "neoliberal policy",
+        "inflation targeting"
+      ],
+      "key_works": [
+        "A Monetary History of the United States",
+        "Capitalism and Freedom",
+        "Free to Choose"
+      ],
+      "brief": "American economist who argued the Great Depression was caused by Federal Reserve policy failure, not market failure — monetarism. His advocacy for free markets, school choice, negative income tax, and drug legalization made him the 20th century's most influential economist after Keynes."
+    },
+    {
+      "name": "John Kenneth Galbraith",
+      "birth_year": 1908,
+      "death_year": 2006,
+      "domains": [
+        "Economics",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Institutional Economics",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Veblen",
+        "Keynes",
+        "Marx"
+      ],
+      "influenced": [
+        "progressive economics",
+        "inequality debates"
+      ],
+      "key_works": [
+        "The Affluent Society",
+        "The New Industrial State",
+        "American Capitalism"
+      ],
+      "brief": "Canadian-American economist who argued affluent societies suffer from private opulence amid public squalor. The 'conventional wisdom' of economics masks the power of large corporations; countervailing power (unions, government) is necessary to balance corporate power."
+    },
+    {
+      "name": "Daniel Kahneman",
+      "birth_year": 1934,
+      "death_year": 2024,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Behavioral Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Amos Tversky",
+        "Simon",
+        "Meehl"
+      ],
+      "influenced": [
+        "Thaler",
+        "Sunstein",
+        "Ariely",
+        "policy nudges"
+      ],
+      "key_works": [
+        "Thinking, Fast and Slow",
+        "Prospect Theory (paper with Tversky)",
+        "Noise (with Sibony and Sunstein)"
+      ],
+      "brief": "Israeli-American psychologist who won the Nobel in Economics for showing that human judgment systematically deviates from rationality. His System 1 / System 2 framework and prospect theory (losses loom larger than gains) are the foundations of behavioral economics."
+    },
+    {
+      "name": "Thorstein Veblen",
+      "birth_year": 1857,
+      "death_year": 1929,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Institutional Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "Spencer",
+        "Marx",
+        "Kant"
+      ],
+      "influenced": [
+        "Galbraith",
+        "institutional economics",
+        "sociology of consumption"
+      ],
+      "key_works": [
+        "The Theory of the Leisure Class",
+        "The Theory of Business Enterprise"
+      ],
+      "brief": "American economist and social critic who coined 'conspicuous consumption' — status is performed through wasteful spending. He attacked the 'leisure class' for economic predation and argued business enterprise systematically sabotages productive industry."
+    },
+    {
+      "name": "Amartya Sen",
+      "birth_year": 1933,
+      "death_year": null,
+      "domains": [
+        "Economics",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Development Economics",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Political Philosophy",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Arrow",
+        "Rawls",
+        "Mill",
+        "Smith"
+      ],
+      "influenced": [
+        "capabilities approach",
+        "human development index",
+        "development economics"
+      ],
+      "key_works": [
+        "Poverty and Famines",
+        "Development as Freedom",
+        "The Idea of Justice",
+        "Collective Choice and Social Welfare"
+      ],
+      "brief": "Indian economist and philosopher who won the Nobel for work on social choice theory and welfare economics. His capabilities approach argues development means expanding real freedoms — not just income — and he showed famines are caused by political failure, not food scarcity."
+    },
+    {
+      "name": "Thomas Piketty",
+      "birth_year": 1971,
+      "death_year": null,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Post-Keynesian",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Kuznets",
+        "Atkinson",
+        "Keynes"
+      ],
+      "influenced": [
+        "inequality debates",
+        "wealth tax proposals",
+        "progressive policy"
+      ],
+      "key_works": [
+        "Capital in the Twenty-First Century",
+        "Capital and Ideology"
+      ],
+      "brief": "French economist who showed using historical data that when r > g (return on capital exceeds economic growth), wealth inequality rises inexorably. His work triggered a global debate on inequality and revived interest in wealth taxes and redistributive policy."
+    },
+    {
+      "name": "Franz Kafka",
+      "birth_year": 1883,
+      "death_year": 1924,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Expressionism",
+          "confidence": 2
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Dostoevsky",
+        "Nietzsche",
+        "Kierkegaard",
+        "Flaubert"
+      ],
+      "influenced": [
+        "Camus",
+        "Borges",
+        "Beckett",
+        "Pynchon",
+        "DFW"
+      ],
+      "key_works": [
+        "The Trial",
+        "The Metamorphosis",
+        "The Castle",
+        "In the Penal Colony",
+        "Amerika"
+      ],
+      "brief": "Czech-German Jewish writer whose dreamlike, nightmarish fiction depicts individuals trapped in incomprehensible bureaucratic systems. 'Kafkaesque' entered the language. His work straddles expressionism's psychological distortion and modernism's formal experimentation."
+    },
+    {
+      "name": "James Joyce",
+      "birth_year": 1882,
+      "death_year": 1941,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Ibsen",
+        "Dante",
+        "Flaubert",
+        "Blake",
+        "Giordano Bruno"
+      ],
+      "influenced": [
+        "Beckett",
+        "Pynchon",
+        "postmodern fiction"
+      ],
+      "key_works": [
+        "Ulysses",
+        "Dubliners",
+        "A Portrait of the Artist as a Young Man",
+        "Finnegans Wake"
+      ],
+      "brief": "Irish writer who took modernist experimentation to its limit. Ulysses layers Homer over a single Dublin day through stream-of-consciousness and 18 different narrative styles. Finnegans Wake is a dream-language pun on all of history — still only half-understood."
+    },
+    {
+      "name": "Virginia Woolf",
+      "birth_year": 1882,
+      "death_year": 1941,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Hardy",
+        "Dostoyevsky",
+        "Sterne",
+        "Bergson"
+      ],
+      "influenced": [
+        "feminist literary theory",
+        "Lessing",
+        "Brooke-Rose"
+      ],
+      "key_works": [
+        "Mrs Dalloway",
+        "To the Lighthouse",
+        "The Waves",
+        "A Room of One's Own",
+        "Orlando"
+      ],
+      "brief": "English modernist writer who perfected stream-of-consciousness to render the texture of inner life in real time. Her feminist essays (A Room of One's Own) argued women need economic independence and private space to produce great art."
+    },
+    {
+      "name": "Marcel Proust",
+      "birth_year": 1871,
+      "death_year": 1922,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Symbolism",
+          "confidence": 2
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Bergson",
+        "Ruskin",
+        "Flaubert",
+        "Baudelaire",
+        "Dostoevsky"
+      ],
+      "influenced": [
+        "modernism",
+        "narrative theory",
+        "Beckett"
+      ],
+      "key_works": [
+        "In Search of Lost Time (7 volumes)"
+      ],
+      "brief": "French novelist whose seven-volume In Search of Lost Time is the supreme exploration of memory, time, and consciousness. Involuntary memory (the madeleine) unlocks the past in full sensory detail. The 20th century's most ambitious novel."
+    },
+    {
+      "name": "Samuel Beckett",
+      "birth_year": 1906,
+      "death_year": 1989,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 2
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Joyce",
+        "Proust",
+        "Schopenhauer",
+        "Kafka",
+        "Descartes"
+      ],
+      "influenced": [
+        "theatre of the absurd",
+        "minimalist fiction",
+        "Pinter"
+      ],
+      "key_works": [
+        "Waiting for Godot",
+        "Endgame",
+        "Molloy",
+        "Malone Dies",
+        "The Unnamable"
+      ],
+      "brief": "Irish writer who stripped language and form to bare minimum to dramatize the human condition: waiting, failing, persisting. Waiting for Godot, in which nothing happens twice, is the defining play of existential absurdism."
+    },
+    {
+      "name": "Jorge Luis Borges",
+      "birth_year": 1899,
+      "death_year": 1986,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Magical Realism",
+          "confidence": 2
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Chesterton",
+        "Poe",
+        "Kafka",
+        "Wells",
+        "Cervantes"
+      ],
+      "influenced": [
+        "Marquez",
+        "Eco",
+        "Pynchon",
+        "Calvino",
+        "postmodern fiction globally"
+      ],
+      "key_works": [
+        "Ficciones",
+        "Labyrinths",
+        "The Aleph",
+        "A Universal History of Infamy"
+      ],
+      "brief": "Argentine writer whose short stories invented a new genre: philosophical fantasy. Infinite libraries, circular labyrinths, forking garden paths — Borges explored infinity, identity, and the nature of fiction itself, anticipating hypertext and postmodernism."
+    },
+    {
+      "name": "Gabriel García Márquez",
+      "birth_year": 1927,
+      "death_year": 2014,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Magical Realism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Kafka",
+        "Faulkner",
+        "Borges",
+        "Rulfo"
+      ],
+      "influenced": [
+        "Rushdie",
+        "Toni Morrison",
+        "Isabel Allende",
+        "world literature"
+      ],
+      "key_works": [
+        "One Hundred Years of Solitude",
+        "Love in the Time of Cholera",
+        "The Autumn of the Patriarch",
+        "Chronicle of a Death Foretold"
+      ],
+      "brief": "Colombian novelist who defined magical realism: the miraculous is narrated in matter-of-fact prose, the mythic and historical coexist without surprise. His Nobel-winning One Hundred Years of Solitude is the most read Spanish-language novel ever written."
+    },
+    {
+      "name": "Thomas Pynchon",
+      "birth_year": 1937,
+      "death_year": null,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Joyce",
+        "Beckett",
+        "Kafka",
+        "Borges",
+        "Faulkner"
+      ],
+      "influenced": [
+        "DFW",
+        "Jonathan Franzen",
+        "American postmodern fiction"
+      ],
+      "key_works": [
+        "Gravity's Rainbow",
+        "The Crying of Lot 49",
+        "V.",
+        "Mason & Dixon",
+        "Against the Day"
+      ],
+      "brief": "America's most reclusive postmodern novelist, whose paranoid, encyclopedic fiction weaves science, history, conspiracy, and entropy into kaleidoscopic narratives. Gravity's Rainbow is the postmodern war novel par excellence."
+    },
+    {
+      "name": "Don DeLillo",
+      "birth_year": 1936,
+      "death_year": null,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Pynchon",
+        "Burroughs",
+        "Beckett"
+      ],
+      "influenced": [
+        "American literary fiction",
+        "media criticism"
+      ],
+      "key_works": [
+        "White Noise",
+        "Libra",
+        "Underworld",
+        "Mao II"
+      ],
+      "brief": "American novelist who mapped the postmodern condition: media saturation, consumer culture, terrorism, and the death of the real. White Noise's 'Most Photographed Barn in America' is the defining image of simulacra supplanting reality."
+    },
+    {
+      "name": "David Foster Wallace",
+      "birth_year": 1962,
+      "death_year": 2008,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Pynchon",
+        "DeLillo",
+        "Dostoevsky",
+        "Wittgenstein"
+      ],
+      "influenced": [
+        "post-postmodern fiction",
+        "literary journalism",
+        "online voice"
+      ],
+      "key_works": [
+        "Infinite Jest",
+        "The Pale King",
+        "A Supposedly Fun Thing I'll Never Do Again",
+        "Consider the Lobster"
+      ],
+      "brief": "American writer who tried to rescue fiction from postmodern irony through radical sincerity. Infinite Jest — 1,079 pages about addiction, entertainment, and America — is his monument. His footnote-dense, maximalist style spawned a generation of imitators."
+    },
+    {
+      "name": "Fyodor Dostoevsky",
+      "birth_year": 1821,
+      "death_year": 1881,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Realism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Pushkin",
+        "Gogol",
+        "Schiller",
+        "Dickens"
+      ],
+      "influenced": [
+        "Kafka",
+        "Nietzsche",
+        "Sartre",
+        "Camus",
+        "Freud",
+        "Bakhtin"
+      ],
+      "key_works": [
+        "Crime and Punishment",
+        "The Brothers Karamazov",
+        "The Idiot",
+        "Notes from Underground",
+        "Demons"
+      ],
+      "brief": "Russian novelist who plumbed the psychology of guilt, freedom, and faith with unmatched intensity. Nietzsche called him the only psychologist he had to reckon with. His underground man is the prototype of existentialist alienation."
+    },
+    {
+      "name": "Leo Tolstoy",
+      "birth_year": 1828,
+      "death_year": 1910,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Realism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Anarchism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Rousseau",
+        "Schopenhauer",
+        "Dickens"
+      ],
+      "influenced": [
+        "Gandhi",
+        "Chekhov",
+        "Wittgenstein",
+        "Orwell"
+      ],
+      "key_works": [
+        "War and Peace",
+        "Anna Karenina",
+        "The Death of Ivan Ilyich",
+        "What Is Art?",
+        "The Kingdom of God Is Within You"
+      ],
+      "brief": "Russian novelist and moral philosopher whose epics (War and Peace, Anna Karenina) are masterworks of realism showing history driven by millions of small acts, not great men. In later life he became a Christian anarchist, influencing Gandhi's nonviolent resistance."
+    },
+    {
+      "name": "Charles Baudelaire",
+      "birth_year": 1821,
+      "death_year": 1867,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Symbolism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Poe",
+        "De Quincey",
+        "Delacroix",
+        "Wagner"
+      ],
+      "influenced": [
+        "Rimbaud",
+        "Verlaine",
+        "Mallarmé",
+        "T.S. Eliot",
+        "modernism"
+      ],
+      "key_works": [
+        "Les Fleurs du Mal",
+        "The Painter of Modern Life",
+        "Paris Spleen"
+      ],
+      "brief": "French poet who bridged Romanticism and Symbolism. His concept of the flâneur — the urban stroller experiencing modernity — and his aesthetics of beauty in decay inaugurated modern poetry and influenced every subsequent French literary movement."
+    },
+    {
+      "name": "T.S. Eliot",
+      "birth_year": 1888,
+      "death_year": 1965,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Dante",
+        "Donne",
+        "Baudelaire",
+        "Laforgue",
+        "Bradley"
+      ],
+      "influenced": [
+        "postwar poetry",
+        "New Criticism",
+        "conservative cultural thought"
+      ],
+      "key_works": [
+        "The Waste Land",
+        "The Love Song of J. Alfred Prufrock",
+        "Four Quartets",
+        "Murder in the Cathedral"
+      ],
+      "brief": "American-British poet and critic who defined literary modernism. The Waste Land fragments myth, quotation, and five languages to diagnose post-WWI spiritual wasteland. His concept of 'objective correlative' and impersonal theory of poetry shaped Anglo-American criticism."
+    },
+    {
+      "name": "Pablo Picasso",
+      "birth_year": 1881,
+      "death_year": 1973,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Cubism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Cézanne",
+        "African masks",
+        "El Greco",
+        "Goya"
+      ],
+      "influenced": [
+        "abstract art",
+        "20th-century visual culture"
+      ],
+      "key_works": [
+        "Les Demoiselles d'Avignon",
+        "Guernica",
+        "Girl Before a Mirror"
+      ],
+      "brief": "Spanish artist and co-founder of Cubism who shatters single-point perspective to show multiple viewpoints simultaneously. Guernica — his response to the fascist bombing of a Basque town — is the 20th century's defining anti-war painting."
+    },
+    {
+      "name": "Marcel Duchamp",
+      "birth_year": 1887,
+      "death_year": 1968,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Dadaism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Conceptual Art",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Cézanne",
+        "Cubism",
+        "Jarry"
+      ],
+      "influenced": [
+        "conceptual art",
+        "Warhol",
+        "Fluxus",
+        "postmodern art"
+      ],
+      "key_works": [
+        "Fountain",
+        "Nude Descending a Staircase",
+        "The Large Glass",
+        "L.H.O.O.Q."
+      ],
+      "brief": "French-American artist who permanently changed art's question from 'what does it look like?' to 'what is art?' His readymades (Fountain is a urinal submitted to a gallery) proposed that art is a conceptual gesture, not a craft — the most radical move in modern art."
+    },
+    {
+      "name": "Salvador Dalí",
+      "birth_year": 1904,
+      "death_year": 1989,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Surrealism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Freud",
+        "Bosch",
+        "Vermeer",
+        "Picasso"
+      ],
+      "influenced": [
+        "pop culture surrealism",
+        "advertising"
+      ],
+      "key_works": [
+        "The Persistence of Memory",
+        "The Temptation of Saint Anthony",
+        "The Sacrament of the Last Supper"
+      ],
+      "brief": "Spanish Surrealist painter who rendered dream imagery with hyperrealistic precision. His melting clocks in The Persistence of Memory have become the visual shorthand for the unconscious. His self-promotion and theatricality made him the 20th century's first artist-celebrity."
+    },
+    {
+      "name": "Andy Warhol",
+      "birth_year": 1928,
+      "death_year": 1987,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Pop Art",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Duchamp",
+        "advertising",
+        "mass media"
+      ],
+      "influenced": [
+        "postmodern art",
+        "celebrity culture",
+        "appropriation art"
+      ],
+      "key_works": [
+        "Campbell's Soup Cans",
+        "Marilyn Diptych",
+        "Shot Marilyns",
+        "Chelsea Girls"
+      ],
+      "brief": "American artist who made consumer culture fine art. By silkscreening Campbell's soup cans and celebrity faces, he erased the boundary between commercial and artistic production — and anticipated the logic of social media, branding, and the 15-minute fame economy."
+    },
+    {
+      "name": "Jackson Pollock",
+      "birth_year": 1912,
+      "death_year": 1956,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Abstract Expressionism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Benton",
+        "Orozco",
+        "Jung",
+        "Native American art"
+      ],
+      "influenced": [
+        "action painting",
+        "American art world dominance",
+        "performance art"
+      ],
+      "key_works": [
+        "No. 5, 1948",
+        "Autumn Rhythm",
+        "Blue Poles"
+      ],
+      "brief": "American painter who dripped, poured, and splattered paint directly onto canvas laid on the floor, making the act of painting visible as gesture and energy. He shifted the center of the art world from Paris to New York and made process itself the subject."
+    },
+    {
+      "name": "Niccolò Machiavelli",
+      "birth_year": 1469,
+      "death_year": 1527,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Machiavellianism / Realpolitik",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 2
+        }
+      ],
+      "era": "Renaissance",
+      "influences": [
+        "Livy",
+        "Thucydides",
+        "Cicero"
+      ],
+      "influenced": [
+        "Hobbes",
+        "Schmitt",
+        "realist IR theory",
+        "modern political science"
+      ],
+      "key_works": [
+        "The Prince",
+        "Discourses on Livy",
+        "The Art of War"
+      ],
+      "brief": "Florentine diplomat who separated politics from morality: the prince must use both force and cunning, be both lion and fox. His realism — politics as the art of acquiring and maintaining power — makes him the first modern political theorist."
+    },
+    {
+      "name": "Vladimir Lenin",
+      "birth_year": 1870,
+      "death_year": 1924,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Leninism / Communism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Marx",
+        "Engels",
+        "Plekhanov",
+        "Clausewitz"
+      ],
+      "influenced": [
+        "Stalin",
+        "Trotsky",
+        "Mao",
+        "Ho Chi Minh",
+        "Castro"
+      ],
+      "key_works": [
+        "What Is to Be Done?",
+        "Imperialism, the Highest Stage of Capitalism",
+        "The State and Revolution"
+      ],
+      "brief": "Russian revolutionary who adapted Marxism for a non-industrial society: a vanguard party of professional revolutionaries would lead the proletariat, seize state power, and build socialism. Led the 1917 Bolshevik Revolution, the most consequential political event of the 20th century."
+    },
+    {
+      "name": "Antonio Gramsci",
+      "birth_year": 1891,
+      "death_year": 1937,
+      "domains": [
+        "Political Science",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Western Marxism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Marx",
+        "Croce",
+        "Machiavelli",
+        "Lenin"
+      ],
+      "influenced": [
+        "cultural studies",
+        "hegemony theory",
+        "Stuart Hall",
+        "Laclau and Mouffe"
+      ],
+      "key_works": [
+        "Prison Notebooks",
+        "Letters from Prison"
+      ],
+      "brief": "Italian Marxist who developed the concept of cultural hegemony: the ruling class maintains power not just by force but by making its worldview common sense. Change requires a 'war of position' in civil society, not just armed revolution. Wrote from a Fascist prison cell."
+    },
+    {
+      "name": "Carl Schmitt",
+      "birth_year": 1888,
+      "death_year": 1985,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Conservatism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Machiavellianism / Realpolitik",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Hobbes",
+        "Hegel",
+        "Machiavelli",
+        "Donoso Cortés"
+      ],
+      "influenced": [
+        "neoconservatism",
+        "post-9/11 legal debates",
+        "state of exception theory",
+        "Agamben"
+      ],
+      "key_works": [
+        "The Concept of the Political",
+        "Political Theology",
+        "Constitutional Theory"
+      ],
+      "brief": "German jurist who defined the political as the distinction between friend and enemy, and argued sovereignty is whoever decides the state of exception. A Nazi party member, his thought is nonetheless indispensable — both the left and right grapple with his challenge to liberal constitutionalism."
+    },
+    {
+      "name": "Friedrich Hayek",
+      "birth_year": 1899,
+      "death_year": 1992,
+      "domains": [
+        "Economics",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Austrian School",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Liberalism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Mises",
+        "Menger",
+        "Hume",
+        "Burke"
+      ],
+      "influenced": [
+        "Thatcher",
+        "Reagan",
+        "neoliberalism",
+        "Nozick"
+      ],
+      "key_works": [
+        "The Road to Serfdom",
+        "The Constitution of Liberty",
+        "Prices and Production",
+        "The Fatal Conceit"
+      ],
+      "brief": "Austrian-British economist and social philosopher who argued that prices aggregate dispersed knowledge no central planner can possess. Planning leads inevitably to tyranny. His ideas were marginalized mid-century, then triumphed under Thatcher and Reagan."
+    },
+    {
+      "name": "Ayn Rand",
+      "birth_year": 1905,
+      "death_year": 1982,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Objectivism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Libertarianism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Aristotle",
+        "Nietzsche",
+        "Mises"
+      ],
+      "influenced": [
+        "Alan Greenspan",
+        "libertarianism",
+        "Silicon Valley culture"
+      ],
+      "key_works": [
+        "Atlas Shrugged",
+        "The Fountainhead",
+        "The Virtue of Selfishness",
+        "Introduction to Objectivist Epistemology"
+      ],
+      "brief": "Russian-American novelist and philosopher who created Objectivism: rational self-interest is the supreme virtue, altruism is evil, laissez-faire capitalism is the only moral system. Cult-like following among technologists and libertarians; dismissed by academic philosophy."
+    },
+    {
+      "name": "Peter Thiel",
+      "birth_year": 1967,
+      "death_year": null,
+      "domains": [
+        "Political Science",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "National Conservatism / Populism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Libertarianism",
+          "confidence": 2
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Accelerationism",
+          "confidence": 1
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "René Girard",
+        "Leo Strauss",
+        "Carl Schmitt",
+        "Ayn Rand",
+        "Tolkien"
+      ],
+      "influenced": [
+        "Silicon Valley politics",
+        "tech conservatism",
+        "nationalist right"
+      ],
+      "key_works": [
+        "Zero to One",
+        "The Diversity Myth",
+        "CS106 Startup class (Stanford)"
+      ],
+      "brief": "German-American venture capitalist and contrarian thinker shaped decisively by René Girard's mimetic theory. He distrusts competition (mimetic conformity), bets on monopolies (zero to one), and has moved from libertarianism toward nationalist conservatism. Co-founder of PayPal, early Facebook investor, Palantir backer."
+    },
+    {
+      "name": "Theodor Adorno",
+      "birth_year": 1903,
+      "death_year": 1969,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Critical Theory / Frankfurt School",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Marx",
+        "Hegel",
+        "Freud",
+        "Weber",
+        "Berg",
+        "Schoenberg"
+      ],
+      "influenced": [
+        "cultural studies",
+        "aesthetic theory",
+        "Frankfurt School second generation"
+      ],
+      "key_works": [
+        "Dialectic of Enlightenment (with Horkheimer)",
+        "Negative Dialectics",
+        "Aesthetic Theory",
+        "Minima Moralia"
+      ],
+      "brief": "German philosopher, sociologist, and musicologist who argued the Enlightenment contains the seeds of barbarism: instrumental reason culminates in Auschwitz. His culture industry thesis — mass culture as administered manipulation — is the founding text of critical media studies."
+    },
+    {
+      "name": "Walter Benjamin",
+      "birth_year": 1892,
+      "death_year": 1940,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Critical Theory / Frankfurt School",
+          "confidence": 2
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Marxism",
+          "confidence": 2
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Kant",
+        "Goethe",
+        "Kafka",
+        "Brecht",
+        "Scholem",
+        "Proust"
+      ],
+      "influenced": [
+        "cultural studies",
+        "media theory",
+        "postcolonial studies"
+      ],
+      "key_works": [
+        "The Work of Art in the Age of Mechanical Reproduction",
+        "The Arcades Project",
+        "Theses on the Philosophy of History",
+        "The Origin of German Tragic Drama"
+      ],
+      "brief": "German-Jewish critic who fused Marxism, Jewish messianism, and Surrealism. His essay on mechanical reproduction — that copies destroy the 'aura' of the original — is the founding text of media theory. He died fleeing the Nazis; The Arcades Project, his unfinished monument to Parisian capitalism, was published posthumously."
+    },
+    {
+      "name": "Gilles Deleuze",
+      "birth_year": 1925,
+      "death_year": 1995,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Post-Structuralism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Spinoza",
+        "Nietzsche",
+        "Bergson",
+        "Hume",
+        "Freud",
+        "Guattari"
+      ],
+      "influenced": [
+        "posthumanism",
+        "assemblage theory",
+        "digital humanities",
+        "Badiou"
+      ],
+      "key_works": [
+        "Difference and Repetition",
+        "Anti-Oedipus (with Guattari)",
+        "A Thousand Plateaus (with Guattari)",
+        "The Logic of Sense"
+      ],
+      "brief": "French philosopher who proposed difference and becoming — not identity and being — as the primary concepts of ontology. With Guattari he developed rhizome theory (non-hierarchical, networked thought) and schizoanalysis against Freudian oedipal models."
+    },
+    {
+      "name": "Murray Rothbard",
+      "birth_year": 1926,
+      "death_year": 1995,
+      "domains": [
+        "Economics",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Austrian School",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Libertarianism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Anarcho-Capitalism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Mises",
+        "Lysander Spooner",
+        "Locke",
+        "Albert Jay Nock"
+      ],
+      "influenced": [
+        "Ron Paul movement",
+        "paleolibertarianism",
+        "crypto-anarchism"
+      ],
+      "key_works": [
+        "Man, Economy, and State",
+        "For a New Liberty",
+        "The Ethics of Liberty",
+        "America's Great Depression"
+      ],
+      "brief": "American economist who pushed Austrian economics and libertarianism to their logical extreme: anarcho-capitalism — abolish the state entirely, privatize everything. His synthesis of natural rights and free-market economics remains the bible of radical libertarianism."
+    },
+    {
+      "name": "John Stuart Mill",
+      "birth_year": 1806,
+      "death_year": 1873,
+      "domains": [
+        "Philosophy",
+        "Political Science",
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Utilitarianism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Empiricism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Liberalism",
+          "confidence": 3
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Bentham",
+        "his father James Mill",
+        "Tocqueville",
+        "Coleridge"
+      ],
+      "influenced": [
+        "liberal political theory",
+        "feminist theory",
+        "welfare economics"
+      ],
+      "key_works": [
+        "On Liberty",
+        "Utilitarianism",
+        "The Subjection of Women",
+        "Principles of Political Economy",
+        "A System of Logic"
+      ],
+      "brief": "British philosopher who liberalized utilitarianism (higher vs. lower pleasures) and gave the most powerful defence of free speech (On Liberty): the only reason to restrict freedom is to prevent harm to others. Also an early feminist arguing for equal legal rights for women."
+    },
+    {
+      "name": "Jeremy Bentham",
+      "birth_year": 1748,
+      "death_year": 1832,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Utilitarianism",
+          "confidence": 3
+        }
+      ],
+      "era": "Enlightenment / 19th Century",
+      "influences": [
+        "Hume",
+        "Helvétius",
+        "Beccaria"
+      ],
+      "influenced": [
+        "Mill",
+        "legal reform",
+        "prison design (Panopticon)",
+        "animal rights"
+      ],
+      "key_works": [
+        "Introduction to the Principles of Morals and Legislation",
+        "The Panopticon Writings"
+      ],
+      "brief": "British philosopher who founded utilitarian ethics: maximize pleasure and minimize pain, calculated with a 'felicific calculus.' His Panopticon — a prison where all inmates could be observed at once — became for Foucault the emblem of modern disciplinary society."
+    },
+    {
+      "name": "William James",
+      "birth_year": 1842,
+      "death_year": 1910,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Pragmatism",
+          "confidence": 3
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "Peirce",
+        "Darwin",
+        "Renouvier"
+      ],
+      "influenced": [
+        "Dewey",
+        "Rorty",
+        "American psychology",
+        "radical empiricism"
+      ],
+      "key_works": [
+        "Pragmatism",
+        "The Principles of Psychology",
+        "The Varieties of Religious Experience",
+        "The Will to Believe"
+      ],
+      "brief": "American philosopher and psychologist who popularized pragmatism: truth is what works, what makes a practical difference in experience. His radical empiricism and defense of religious belief against scientific reductionism made him America's most influential philosopher."
+    },
+    {
+      "name": "John Dewey",
+      "birth_year": 1859,
+      "death_year": 1952,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Pragmatism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 2
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Hegel",
+        "William James",
+        "Darwin"
+      ],
+      "influenced": [
+        "progressive education",
+        "American liberalism",
+        "Rorty"
+      ],
+      "key_works": [
+        "Democracy and Education",
+        "Experience and Nature",
+        "The Quest for Certainty",
+        "Art as Experience"
+      ],
+      "brief": "American pragmatist philosopher who argued democracy is a way of life, not just a government form, and that education must be experiential and problem-solving rather than rote. The most influential American philosopher of the 20th century on educational practice."
+    },
+    {
+      "name": "Alasdair MacIntyre",
+      "birth_year": 1929,
+      "death_year": null,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Virtue Ethics",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Communitarianism",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Aristotle",
+        "Aquinas",
+        "Marx",
+        "Wittgenstein"
+      ],
+      "influenced": [
+        "communitarian critique of liberalism",
+        "Catholic social thought"
+      ],
+      "key_works": [
+        "After Virtue",
+        "Whose Justice? Which Rationality?",
+        "Three Rival Versions of Moral Enquiry"
+      ],
+      "brief": "Scottish philosopher who argued in After Virtue that modern moral discourse is in catastrophic disorder: Enlightenment ethics failed, and only Aristotelian virtue ethics embedded in community tradition can provide coherent moral reasoning. A landmark in the communitarian critique of liberal individualism."
+    },
+    {
+      "name": "Michael Sandel",
+      "birth_year": 1953,
+      "death_year": null,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Communitarianism",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Aristotle",
+        "MacIntyre",
+        "Taylor",
+        "Rawls"
+      ],
+      "influenced": [
+        "public philosophy",
+        "critique of meritocracy"
+      ],
+      "key_works": [
+        "Liberalism and the Limits of Justice",
+        "The Case against Perfection",
+        "Justice: What's the Right Thing to Do?",
+        "The Tyranny of Merit"
+      ],
+      "brief": "American political philosopher who challenged Rawls from a communitarian standpoint: the self is not prior to its social ties; justice requires attending to the common good, not just rights. His Harvard Justice course is one of the most viewed in the world."
+    },
+    {
+      "name": "Charles Baudelaire",
+      "birth_year": 1821,
+      "death_year": 1867,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Symbolism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Poe",
+        "De Quincey",
+        "Delacroix"
+      ],
+      "influenced": [
+        "Rimbaud",
+        "Verlaine",
+        "Mallarmé",
+        "T.S. Eliot",
+        "Modernism"
+      ],
+      "key_works": [
+        "Les Fleurs du Mal",
+        "The Painter of Modern Life",
+        "Paris Spleen"
+      ],
+      "brief": "French poet and critic who bridged Romanticism and Symbolism, establishing beauty in transgression and decay. His flâneur figure — the modern urban wanderer — became central to modernity theory."
+    },
+    {
+      "name": "Nick Land",
+      "birth_year": 1962,
+      "death_year": null,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Post-Structuralism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Accelerationism",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Deleuze",
+        "Guattari",
+        "Bataille",
+        "Nietzsche",
+        "Kant"
+      ],
+      "influenced": [
+        "Dark Enlightenment",
+        "neoreaction (NRx)",
+        "right-accelerationism"
+      ],
+      "key_works": [
+        "The Thirst for Annihilation",
+        "Fanged Noumena",
+        "The Dark Enlightenment"
+      ],
+      "brief": "British philosopher turned online provocateur who launched accelerationism: capitalism's inhuman drives should be intensified, not resisted, until they dissolve the human entirely. His Dark Enlightenment essays pioneered neoreactionary politics, fusing anti-democracy with tech utopianism."
+    },
+    {
+      "name": "Mark Fisher",
+      "birth_year": 1968,
+      "death_year": 2017,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Critical Theory / Frankfurt School",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Deleuze",
+        "Guattari",
+        "Land",
+        "Jameson",
+        "Baudrillard"
+      ],
+      "influenced": [
+        "cultural criticism",
+        "left accelerationism",
+        "hauntology"
+      ],
+      "key_works": [
+        "Capitalist Realism",
+        "Ghosts of My Life",
+        "The Weird and the Eerie"
+      ],
+      "brief": "British cultural theorist who coined 'capitalist realism': it is easier to imagine the end of the world than the end of capitalism. His theory of hauntology (culture haunted by lost futures) diagnosed why contemporary pop culture is stuck looping the past."
+    },
+    {
+      "name": "René Girard",
+      "birth_year": 1923,
+      "death_year": 2015,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 1
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Dostoevsky",
+        "Proust",
+        "Cervantes",
+        "Shakespeare",
+        "Freud"
+      ],
+      "influenced": [
+        "Peter Thiel",
+        "mimetic theory",
+        "literary anthropology"
+      ],
+      "key_works": [
+        "Deceit, Desire, and the Novel",
+        "Violence and the Sacred",
+        "Things Hidden Since the Foundation of the World",
+        "The Scapegoat"
+      ],
+      "brief": "French-American literary theorist and anthropologist who proposed mimetic desire: we don't want things inherently — we want what others want. Social cohesion is maintained through the scapegoat mechanism (sacrificing a victim to discharge collective violence). His thought deeply shapes Peter Thiel."
+    },
+    {
+      "name": "Jean Baudrillard",
+      "birth_year": 1929,
+      "death_year": 2007,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Postmodernism",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Post-Structuralism",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Saussure",
+        "McLuhan",
+        "Debord",
+        "Bataille"
+      ],
+      "influenced": [
+        "media theory",
+        "The Matrix",
+        "DeLillo",
+        "simulation theory"
+      ],
+      "key_works": [
+        "Simulacra and Simulation",
+        "The Consumer Society",
+        "The Gulf War Did Not Take Place",
+        "America"
+      ],
+      "brief": "French theorist of hyperreality: the simulation has replaced the real; signs no longer refer to anything beyond themselves. His Simulacra and Simulation — the book Neo keeps his money in at the start of The Matrix — is the defining statement of postmodern media theory."
+    },
+    {
+      "name": "Fredric Jameson",
+      "birth_year": 1934,
+      "death_year": 2024,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Western Marxism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Sartre",
+        "Adorno",
+        "Althusser",
+        "Lukács",
+        "Hegel"
+      ],
+      "influenced": [
+        "cultural Marxism",
+        "postmodern theory",
+        "Mark Fisher"
+      ],
+      "key_works": [
+        "Postmodernism, or the Cultural Logic of Late Capitalism",
+        "The Political Unconscious",
+        "Marxism and Form"
+      ],
+      "brief": "American Marxist literary critic who defined postmodernism as the cultural logic of late capitalism: pastiche replaces parody, the historical sense collapses, everything becomes commodified aesthetic surface. His 'always historicize!' slogan underpins cultural materialism."
+    },
+    {
+      "name": "Émile Durkheim",
+      "birth_year": 1858,
+      "death_year": 1917,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 1
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "Comte",
+        "Kant",
+        "Spencer"
+      ],
+      "influenced": [
+        "sociology",
+        "anthropology",
+        "social cohesion theory"
+      ],
+      "key_works": [
+        "The Division of Labour in Society",
+        "Suicide",
+        "The Elementary Forms of Religious Life",
+        "Rules of Sociological Method"
+      ],
+      "brief": "French sociologist who founded modern sociology. He showed that even suicide — seemingly the most individual act — is shaped by social integration rates. His concept of anomie (normlessness) and collective consciousness remain central to social theory."
+    },
+    {
+      "name": "Max Weber",
+      "birth_year": 1864,
+      "death_year": 1920,
+      "domains": [
+        "Philosophy",
+        "Political Science",
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "German Historical School",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Machiavellianism / Realpolitik",
+          "confidence": 2
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "Nietzsche",
+        "Marx",
+        "Kant",
+        "Dilthey"
+      ],
+      "influenced": [
+        "sociology",
+        "political science",
+        "economics",
+        "Habermas",
+        "Frankfurt School"
+      ],
+      "key_works": [
+        "The Protestant Ethic and the Spirit of Capitalism",
+        "Economy and Society",
+        "Politics as a Vocation",
+        "Science as a Vocation"
+      ],
+      "brief": "German sociologist who argued capitalism's spirit arose from Protestant asceticism, and that modernity is an 'iron cage' of bureaucratic rationalization. His distinction between power (Macht) and legitimacy and his ideal types remain foundational to social science."
+    },
+    {
+      "name": "Alexis de Tocqueville",
+      "birth_year": 1805,
+      "death_year": 1859,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Classical Liberalism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Conservatism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Montesquieu",
+        "Burke",
+        "Pascal"
+      ],
+      "influenced": [
+        "liberal political theory",
+        "civic society theory",
+        "American political thought"
+      ],
+      "key_works": [
+        "Democracy in America",
+        "The Old Regime and the Revolution"
+      ],
+      "brief": "French political thinker whose Democracy in America remains the most penetrating analysis of American democratic culture: the tension between equality and liberty, tyranny of the majority, and the importance of civic associations. He anticipated democratic atomism and conformism."
+    },
+    {
+      "name": "Herbert Marcuse",
+      "birth_year": 1898,
+      "death_year": 1979,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Critical Theory / Frankfurt School",
+          "confidence": 3
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Marxism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Marx",
+        "Hegel",
+        "Freud",
+        "Heidegger"
+      ],
+      "influenced": [
+        "New Left",
+        "1968 movements",
+        "liberation theology"
+      ],
+      "key_works": [
+        "Eros and Civilization",
+        "One-Dimensional Man",
+        "An Essay on Liberation"
+      ],
+      "brief": "German-American philosopher and Frankfurt School member whose One-Dimensional Man argued that advanced industrial society absorbs all opposition through consumer culture, creating 'repressive desublimation.' He became the philosophical hero of the 1968 student revolts."
+    },
+    {
+      "name": "Sigmund Freud",
+      "birth_year": 1856,
+      "death_year": 1939,
+      "domains": [
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 1
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "Darwin",
+        "Brentano",
+        "Breuer",
+        "Charcot"
+      ],
+      "influenced": [
+        "psychoanalysis",
+        "Lacan",
+        "Frankfurt School",
+        "surrealism",
+        "feminism",
+        "literary theory"
+      ],
+      "key_works": [
+        "The Interpretation of Dreams",
+        "The Unconscious",
+        "Civilization and Its Discontents",
+        "Beyond the Pleasure Principle",
+        "Three Essays on the Theory of Sexuality"
+      ],
+      "brief": "Austrian neurologist who invented psychoanalysis: the unconscious, repression, dreams as wish-fulfillment, and the Oedipus complex. His model of mind — id, ego, superego — and his diagnosis of civilization as requiring repression of instinct shaped 20th-century culture as profoundly as any scientist."
+    },
+    {
+      "name": "Gustave Flaubert",
+      "birth_year": 1821,
+      "death_year": 1880,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Realism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Naturalism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Cervantes",
+        "Shakespeare",
+        "Montaigne",
+        "Hugo"
+      ],
+      "influenced": [
+        "Maupassant",
+        "James",
+        "Proust",
+        "Joyce",
+        "Kafka"
+      ],
+      "key_works": [
+        "Madame Bovary",
+        "Sentimental Education",
+        "A Sentimental Education",
+        "Bouvard and Pécuchet"
+      ],
+      "brief": "French novelist who perfected realism with his doctrine of le mot juste — the exactly right word. Madame Bovary's free indirect discourse (inhabiting the character's consciousness without the narrator's intrusion) is one of fiction's great technical innovations."
+    },
+    {
+      "name": "William Blake",
+      "birth_year": 1757,
+      "death_year": 1827,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 3
+        }
+      ],
+      "era": "Romantic Era",
+      "influences": [
+        "Milton",
+        "Swedenborg",
+        "Boehme"
+      ],
+      "influenced": [
+        "Yeats",
+        "Allen Ginsberg",
+        "Beat poetry",
+        "psychedelia"
+      ],
+      "key_works": [
+        "Songs of Innocence and Experience",
+        "The Marriage of Heaven and Hell",
+        "Milton",
+        "Jerusalem"
+      ],
+      "brief": "English Romantic poet, painter, and printmaker who created his own mythological system. He attacked Newtonian rationalism and industrial capitalism as 'dark Satanic mills,' and celebrated imagination as the highest human faculty. His visionary art influenced the counterculture."
+    },
+    {
+      "name": "Mary Shelley",
+      "birth_year": 1797,
+      "death_year": 1851,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Gothic",
+          "confidence": 3
+        }
+      ],
+      "era": "Romantic Era",
+      "influences": [
+        "William Godwin",
+        "Mary Wollstonecraft",
+        "Percy Shelley",
+        "Byron"
+      ],
+      "influenced": [
+        "science fiction genre",
+        "Gothic tradition",
+        "feminist literary criticism"
+      ],
+      "key_works": [
+        "Frankenstein",
+        "The Last Man",
+        "Valperga"
+      ],
+      "brief": "English novelist who wrote Frankenstein at 18 — founding the science fiction genre. The novel raises questions about the ethics of creation, the boundaries of humanity, and what it means to be a monster that remain urgently contemporary."
+    },
+    {
+      "name": "George Orwell",
+      "birth_year": 1903,
+      "death_year": 1950,
+      "domains": [
+        "Art & Literature",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Social Realism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Dickens",
+        "Swift",
+        "Tolstoy",
+        "London"
+      ],
+      "influenced": [
+        "political journalism",
+        "dystopian fiction",
+        "democratic socialism"
+      ],
+      "key_works": [
+        "Nineteen Eighty-Four",
+        "Animal Farm",
+        "Homage to Catalonia",
+        "The Road to Wigan Pier",
+        "Politics and the English Language"
+      ],
+      "brief": "English novelist and essayist who fused socialist politics with crystalline prose. Animal Farm allegorized Stalinist betrayal of the revolution; Nineteen Eighty-Four invented the vocabulary — doublethink, Newspeak, Big Brother — of modern totalitarianism. 'Orwellian' entered every language."
+    },
+    {
+      "name": "Albert Camus",
+      "birth_year": 1913,
+      "death_year": 1960,
+      "domains": [
+        "Philosophy",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Kierkegaard",
+        "Nietzsche",
+        "Dostoevsky",
+        "Kafka"
+      ],
+      "influenced": [
+        "postwar French literature",
+        "humanism"
+      ],
+      "key_works": [
+        "The Stranger",
+        "The Myth of Sisyphus",
+        "The Plague",
+        "The Rebel"
+      ],
+      "brief": "French-Algerian writer whose Myth of Sisyphus defined the Absurd: life is meaningless but must be lived. Unlike Sartre he rejected political violence and championed a rebellious humanism — we must imagine Sisyphus happy."
+    },
+    {
+      "name": "Hannah Arendt",
+      "birth_year": 1906,
+      "death_year": 1975,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Heidegger",
+        "Jaspers",
+        "Kant",
+        "Aristotle"
+      ],
+      "influenced": [
+        "republican theory",
+        "totalitarianism studies"
+      ],
+      "key_works": [
+        "The Origins of Totalitarianism",
+        "The Human Condition",
+        "Eichmann in Jerusalem",
+        "On Revolution"
+      ],
+      "brief": "German-American political philosopher who showed that totalitarianism is a novel form of government, not just tyranny. Her coverage of the Eichmann trial coined 'the banality of evil' — evil can be committed thoughtlessly by ordinary people following orders."
+    },
+    {
+      "name": "Noam Chomsky",
+      "birth_year": 1928,
+      "death_year": null,
+      "domains": [
+        "Political Science",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Anarchism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Social Democracy",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Orwell",
+        "Bakunin",
+        "Russell",
+        "Dewey"
+      ],
+      "influenced": [
+        "anti-imperialism",
+        "media criticism",
+        "linguistics"
+      ],
+      "key_works": [
+        "Manufacturing Consent (with Herman)",
+        "Syntactic Structures",
+        "Hegemony or Survival",
+        "Understanding Power"
+      ],
+      "brief": "American linguist and political dissident who revolutionized linguistics with universal grammar, then became the world's leading critic of US foreign policy. Manufacturing Consent's 'propaganda model' shows how mass media systematically serve elite interests."
+    },
+    {
+      "name": "Frantz Fanon",
+      "birth_year": 1925,
+      "death_year": 1961,
+      "domains": [
+        "Political Science",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 2
+        },
+        {
+          "domain": "Philosophy",
+          "name": "Existentialism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Sartre",
+        "Hegel",
+        "Freud",
+        "Césaire",
+        "Marx"
+      ],
+      "influenced": [
+        "postcolonial theory",
+        "Black consciousness",
+        "Third World revolutions"
+      ],
+      "key_works": [
+        "Black Skin, White Masks",
+        "The Wretched of the Earth"
+      ],
+      "brief": "Martinican-Algerian psychiatrist and revolutionary theorist who analyzed the psychological damage of colonialism on both the colonized and colonizer. The Wretched of the Earth, with a preface by Sartre, became the bible of Third World liberation movements."
+    },
+    {
+      "name": "Edward Said",
+      "birth_year": 1935,
+      "death_year": 2003,
+      "domains": [
+        "Political Science",
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Post-Structuralism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Foucault",
+        "Gramsci",
+        "Fanon",
+        "Conrad"
+      ],
+      "influenced": [
+        "postcolonial studies",
+        "cultural criticism"
+      ],
+      "key_works": [
+        "Orientalism",
+        "Culture and Imperialism",
+        "The Question of Palestine"
+      ],
+      "brief": "Palestinian-American literary critic who launched postcolonial studies with Orientalism: Western scholarship constructs 'the Orient' as exotic, backward, and unchanging — a construction that served colonial domination. Foucault's discourse analysis applied to empire."
+    },
+    {
+      "name": "Leo Strauss",
+      "birth_year": 1899,
+      "death_year": 1973,
+      "domains": [
+        "Political Science",
+        "Philosophy"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Neoconservatism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 2
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Plato",
+        "Aristotle",
+        "Machiavelli",
+        "Maimonides"
+      ],
+      "influenced": [
+        "neoconservatism",
+        "Allan Bloom",
+        "Harvey Mansfield",
+        "Wolfowitz",
+        "Peter Thiel"
+      ],
+      "key_works": [
+        "Natural Right and History",
+        "Persecution and the Art of Writing",
+        "The City and Man"
+      ],
+      "brief": "German-American political philosopher who argued the Enlightenment's rejection of natural right leads to nihilism (relativism), and that great thinkers wrote esoterically — hiding dangerous truths from the vulgar. His students shaped neoconservative foreign policy in the Bush administration."
+    },
+    {
+      "name": "Francis Fukuyama",
+      "birth_year": 1952,
+      "death_year": null,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Neoliberalism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Neoconservatism",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Hegel",
+        "Kojève",
+        "Strauss",
+        "Huntington"
+      ],
+      "influenced": [
+        "post-Cold War political thought"
+      ],
+      "key_works": [
+        "The End of History and the Last Man",
+        "The Origins of Political Order",
+        "Political Order and Political Decay"
+      ],
+      "brief": "American political scientist who declared after 1989 that liberal democracy and market capitalism represent the 'end of history' — the final form of human government. He has since revised this view as authoritarianism resurged and liberal democracy frayed."
+    },
+    {
+      "name": "Samuel Huntington",
+      "birth_year": 1927,
+      "death_year": 2008,
+      "domains": [
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Political Science",
+          "name": "Conservatism",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Machiavellianism / Realpolitik",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Morgenthau",
+        "Schmitt",
+        "Weber"
+      ],
+      "influenced": [
+        "post-Cold War IR theory",
+        "neoconservatism",
+        "culture war politics"
+      ],
+      "key_works": [
+        "The Clash of Civilizations",
+        "The Soldier and the State",
+        "Who Are We?"
+      ],
+      "brief": "American political scientist who predicted post-Cold War conflict would run along civilizational rather than ideological lines — the 'clash of civilizations' thesis. His warnings about Western cultural confidence foreshadowed the culture war and immigration debates of the 2010s."
+    },
+    {
+      "name": "Bertolt Brecht",
+      "birth_year": 1898,
+      "death_year": 1956,
+      "domains": [
+        "Art & Literature",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Social Realism",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Marxism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Marx",
+        "Wedekind",
+        "Kipling",
+        "Villon"
+      ],
+      "influenced": [
+        "postwar theatre",
+        "political theatre",
+        "film theory"
+      ],
+      "key_works": [
+        "Mother Courage and Her Children",
+        "The Threepenny Opera",
+        "The Good Person of Szechwan",
+        "Baal"
+      ],
+      "brief": "German playwright who invented epic theatre: the Verfremdungseffekt (alienation effect) prevents emotional identification so audiences think critically about social conditions rather than lose themselves in drama. The defining Marxist theatrical practitioner."
+    },
+    {
+      "name": "Virginia Woolf",
+      "birth_year": 1882,
+      "death_year": 1941,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Hardy",
+        "Dostoevsky",
+        "Sterne",
+        "Bergson"
+      ],
+      "influenced": [
+        "feminist literary theory",
+        "stream of consciousness",
+        "Lessing"
+      ],
+      "key_works": [
+        "Mrs Dalloway",
+        "To the Lighthouse",
+        "The Waves",
+        "A Room of One's Own",
+        "Orlando"
+      ],
+      "brief": "English modernist who rendered consciousness in real time through stream of consciousness. Her feminist essays argued women's creative potential is strangled by economic dependence and lack of private space — still urgently relevant."
+    },
+    {
+      "name": "Hannah Arendt",
+      "birth_year": 1906,
+      "death_year": 1975,
+      "domains": [
+        "Philosophy",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Philosophy",
+          "name": "Phenomenology",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Classical Republicanism",
+          "confidence": 3
+        }
+      ],
+      "era": "20th Century",
+      "influences": [
+        "Heidegger",
+        "Jaspers",
+        "Kant",
+        "Aristotle"
+      ],
+      "influenced": [
+        "republican theory",
+        "totalitarianism studies"
+      ],
+      "key_works": [
+        "The Origins of Totalitarianism",
+        "The Human Condition",
+        "Eichmann in Jerusalem"
+      ],
+      "brief": "German-American political philosopher who analyzed totalitarianism and the 'banality of evil.' The Human Condition distinguishes labor, work, and action as modes of human life, and argues political action — beginning something new — is the highest human activity."
+    },
+    {
+      "name": "Edgar Allan Poe",
+      "birth_year": 1809,
+      "death_year": 1849,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Gothic Literature",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "E.T.A. Hoffmann",
+        "Coleridge",
+        "Charles Brockden Brown"
+      ],
+      "influenced": [
+        "Baudelaire",
+        "H.P. Lovecraft",
+        "Borges",
+        "Arthur Conan Doyle"
+      ],
+      "key_works": [
+        "The Raven",
+        "The Tell-Tale Heart",
+        "The Fall of the House of Usher",
+        "Murders in the Rue Morgue"
+      ],
+      "brief": "American writer who defined the Gothic short story and invented detective fiction. His tales of psychological terror and the uncanny established horror as a serious literary mode and profoundly shaped French Symbolism through Baudelaire's translations."
+    },
+    {
+      "name": "Bram Stoker",
+      "birth_year": 1847,
+      "death_year": 1912,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Gothic Literature",
+          "confidence": 3
+        }
+      ],
+      "era": "Victorian Era",
+      "influences": [
+        "Sheridan Le Fanu",
+        "John Polidori",
+        "Edgar Allan Poe"
+      ],
+      "influenced": [
+        "Anne Rice",
+        "Stephen King",
+        "popular vampire mythology"
+      ],
+      "key_works": [
+        "Dracula",
+        "The Jewel of Seven Stars"
+      ],
+      "brief": "Irish novelist whose Dracula (1897) synthesized Eastern European folklore, Victorian anxieties about gender and empire, and Gothic atmosphere into the definitive vampire myth, which has permeated Western popular culture ever since."
+    },
+    {
+      "name": "Ann Radcliffe",
+      "birth_year": 1764,
+      "death_year": 1823,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Gothic Literature",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Romanticism",
+          "confidence": 2
+        }
+      ],
+      "era": "Late 18th Century",
+      "influences": [
+        "Horace Walpole",
+        "Edmund Burke"
+      ],
+      "influenced": [
+        "Jane Austen",
+        "Edgar Allan Poe",
+        "Charlotte Brontë"
+      ],
+      "key_works": [
+        "The Mysteries of Udolpho",
+        "The Italian",
+        "A Sicilian Romance"
+      ],
+      "brief": "English novelist who perfected the 'explained supernatural' Gothic novel. The most popular British author of the 1790s, she shaped the genre's tropes of ruined castles, imperiled heroines, and sublime landscapes that defined Gothic fiction."
+    },
+    {
+      "name": "Claude Monet",
+      "birth_year": 1840,
+      "death_year": 1926,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Impressionism",
+          "confidence": 3
+        }
+      ],
+      "era": "Late 19th Century",
+      "influences": [
+        "Eugène Boudin",
+        "Johan Jongkind",
+        "Édouard Manet"
+      ],
+      "influenced": [
+        "Post-Impressionism",
+        "Abstract Expressionism",
+        "Color Field painting"
+      ],
+      "key_works": [
+        "Water Lilies series",
+        "Haystacks series",
+        "Rouen Cathedral series",
+        "Impression, Sunrise"
+      ],
+      "brief": "French painter who gave Impressionism its name. His serial paintings of haystacks, cathedrals, and water lilies studied how light transforms the same subject across time and season, pushing toward pure optical sensation and anticipating abstraction."
+    },
+    {
+      "name": "Pierre-Auguste Renoir",
+      "birth_year": 1841,
+      "death_year": 1919,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Impressionism",
+          "confidence": 3
+        }
+      ],
+      "era": "Late 19th Century",
+      "influences": [
+        "Édouard Manet",
+        "Gustave Courbet",
+        "Delacroix"
+      ],
+      "influenced": [
+        "Henri Matisse",
+        "Fauvism"
+      ],
+      "key_works": [
+        "Luncheon of the Boating Party",
+        "Dance at Le Moulin de la Galette",
+        "The Swing"
+      ],
+      "brief": "French Impressionist celebrated for luminous, sensuous depictions of modern Parisian leisure. His emphasis on color and texture over line became central to the Impressionist aesthetic."
+    },
+    {
+      "name": "Edgar Degas",
+      "birth_year": 1834,
+      "death_year": 1917,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Impressionism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Realism",
+          "confidence": 2
+        }
+      ],
+      "era": "Late 19th Century",
+      "influences": [
+        "Ingres",
+        "Édouard Manet",
+        "Japanese woodblock prints"
+      ],
+      "influenced": [
+        "Henri Toulouse-Lautrec",
+        "Mary Cassatt"
+      ],
+      "key_works": [
+        "The Dance Class",
+        "L'Absinthe",
+        "The Ballet Rehearsal",
+        "Little Dancer Aged Fourteen"
+      ],
+      "brief": "French artist known for his intimate studies of ballet dancers and café society, rendered with radical cropping borrowed from photography and Japanese prints. He bridged classical draftsmanship and Impressionist observation."
+    },
+    {
+      "name": "Vincent van Gogh",
+      "birth_year": 1853,
+      "death_year": 1890,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Post-Impressionism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Expressionism",
+          "confidence": 2
+        }
+      ],
+      "era": "Late 19th Century",
+      "influences": [
+        "Rembrandt",
+        "Jean-François Millet",
+        "Paul Gauguin",
+        "Japanese prints"
+      ],
+      "influenced": [
+        "Expressionism",
+        "Fauvism",
+        "Edvard Munch"
+      ],
+      "key_works": [
+        "The Starry Night",
+        "Sunflowers",
+        "Bedroom in Arles",
+        "The Potato Eaters"
+      ],
+      "brief": "Dutch Post-Impressionist whose turbulent brushwork and vivid color expressed psychological states with unprecedented directness. Though largely unrecognized in his lifetime, he became one of the most influential figures in Western art and a prototype for the 'tortured artist' archetype."
+    },
+    {
+      "name": "Paul Cézanne",
+      "birth_year": 1839,
+      "death_year": 1906,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Post-Impressionism",
+          "confidence": 3
+        }
+      ],
+      "era": "Late 19th Century",
+      "influences": [
+        "Pissarro",
+        "Monet",
+        "Delacroix"
+      ],
+      "influenced": [
+        "Pablo Picasso",
+        "Georges Braque",
+        "Cubism",
+        "Henri Matisse"
+      ],
+      "key_works": [
+        "The Card Players",
+        "Mont Sainte-Victoire series",
+        "The Large Bathers",
+        "Apples and Oranges"
+      ],
+      "brief": "French painter who bridged Impressionism and Cubism by reducing nature to geometric essentials. Called 'the father of us all' by Picasso, his formal innovations opened the door to modern abstract art."
+    },
+    {
+      "name": "Paul Gauguin",
+      "birth_year": 1848,
+      "death_year": 1903,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Post-Impressionism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Symbolism",
+          "confidence": 2
+        }
+      ],
+      "era": "Late 19th Century",
+      "influences": [
+        "Cézanne",
+        "van Gogh",
+        "Japanese prints",
+        "Polynesian art"
+      ],
+      "influenced": [
+        "Fauvism",
+        "Henri Matisse",
+        "Primitivism in modern art"
+      ],
+      "key_works": [
+        "Where Do We Come From? What Are We? Where Are We Going?",
+        "The Vision After the Sermon",
+        "Spirit of the Dead Watching"
+      ],
+      "brief": "French Post-Impressionist who abandoned European civilization for Polynesia, using bold color and flat pattern to explore spirituality and the unconscious. His synthetic style anticipated Fauvism and Expressionism."
+    },
+    {
+      "name": "Langston Hughes",
+      "birth_year": 1902,
+      "death_year": 1967,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Harlem Renaissance",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 2
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Paul Laurence Dunbar",
+        "Carl Sandburg",
+        "Walt Whitman",
+        "W.E.B. Du Bois"
+      ],
+      "influenced": [
+        "Gwendolyn Brooks",
+        "Amiri Baraka",
+        "Maya Angelou"
+      ],
+      "key_works": [
+        "The Weary Blues",
+        "Montage of a Dream Deferred",
+        "Not Without Laughter",
+        "The Ways of White Folks"
+      ],
+      "brief": "Central poet of the Harlem Renaissance who embedded jazz rhythms, blues vernacular, and Black urban speech into modernist poetry. His work celebrated Black life without apology and influenced every subsequent generation of African American writers."
+    },
+    {
+      "name": "Zora Neale Hurston",
+      "birth_year": 1891,
+      "death_year": 1960,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Harlem Renaissance",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Franz Boas",
+        "Langston Hughes",
+        "African American folklore"
+      ],
+      "influenced": [
+        "Alice Walker",
+        "Toni Morrison",
+        "Black feminist literature"
+      ],
+      "key_works": [
+        "Their Eyes Were Watching God",
+        "Mules and Men",
+        "Dust Tracks on a Road"
+      ],
+      "brief": "African American novelist and anthropologist who documented Black Southern folklore while writing fiction of uncompromising lyrical power. Neglected after her death, she was resurrected by Alice Walker in the 1970s as a founding figure of Black literary feminism."
+    },
+    {
+      "name": "W.E.B. Du Bois",
+      "birth_year": 1868,
+      "death_year": 1963,
+      "domains": [
+        "Art & Literature",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Harlem Renaissance",
+          "confidence": 2
+        },
+        {
+          "domain": "Political Science",
+          "name": "Socialism",
+          "confidence": 2
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "William James",
+        "Hegel",
+        "Marx"
+      ],
+      "influenced": [
+        "Frantz Fanon",
+        "Langston Hughes",
+        "civil rights movement",
+        "post-colonial theory"
+      ],
+      "key_works": [
+        "The Souls of Black Folk",
+        "Black Reconstruction in America",
+        "The Philadelphia Negro"
+      ],
+      "brief": "Sociologist, historian, and civil rights activist who coined 'double consciousness' — the experience of Black Americans navigating two identities. Co-founder of the NAACP, his scholarship shaped Pan-Africanism and the civil rights movement."
+    },
+    {
+      "name": "Jack Kerouac",
+      "birth_year": 1922,
+      "death_year": 1969,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Beat Generation",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Modernism",
+          "confidence": 1
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Thomas Wolfe",
+        "Walt Whitman",
+        "Allen Ginsberg",
+        "Neal Cassady"
+      ],
+      "influenced": [
+        "Bob Dylan",
+        "Hunter S. Thompson",
+        "the counterculture movement"
+      ],
+      "key_works": [
+        "On the Road",
+        "The Dharma Bums",
+        "Big Sur",
+        "Visions of Cody"
+      ],
+      "brief": "American novelist whose spontaneous prose style and cross-country narratives defined Beat literature. On the Road (1957) became a generational manifesto of restlessness and rejection of postwar American conformity, catalyzing the 1960s counterculture."
+    },
+    {
+      "name": "Allen Ginsberg",
+      "birth_year": 1926,
+      "death_year": 1997,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Beat Generation",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 1
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Walt Whitman",
+        "William Blake",
+        "William Carlos Williams",
+        "William S. Burroughs"
+      ],
+      "influenced": [
+        "Bob Dylan",
+        "The Beatles",
+        "spoken word poetry",
+        "punk literature"
+      ],
+      "key_works": [
+        "Howl",
+        "Kaddish",
+        "America",
+        "Plutonian Ode"
+      ],
+      "brief": "American poet whose Howl (1956) — a raw indictment of Cold War conformity — triggered a landmark obscenity trial. Central organizer of the Beat movement and later a countercultural icon bridging poetry, Buddhism, and political activism."
+    },
+    {
+      "name": "William S. Burroughs",
+      "birth_year": 1914,
+      "death_year": 1997,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Beat Generation",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Postmodernism",
+          "confidence": 2
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Franz Kafka",
+        "Alfred Korzybski",
+        "Dada",
+        "Surrealism"
+      ],
+      "influenced": [
+        "David Bowie",
+        "Patti Smith",
+        "Kurt Cobain",
+        "cyberpunk fiction"
+      ],
+      "key_works": [
+        "Naked Lunch",
+        "Junky",
+        "Nova Express",
+        "The Soft Machine"
+      ],
+      "brief": "American novelist whose cut-up technique subverted narrative coherence and literary authority. Naked Lunch's nightmarish visions of addiction and control anticipated postmodern fragmentation and influenced music, visual art, and cyberpunk."
+    },
+    {
+      "name": "Donald Judd",
+      "birth_year": 1928,
+      "death_year": 1994,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Minimalism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Conceptual Art",
+          "confidence": 2
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Abstract Expressionism",
+        "Frank Stella",
+        "Ad Reinhardt"
+      ],
+      "influenced": [
+        "Richard Serra",
+        "Dan Flavin",
+        "contemporary sculpture"
+      ],
+      "key_works": [
+        "Specific Objects (essay)",
+        "Stacks",
+        "Marfa installations"
+      ],
+      "brief": "American artist and theorist who coined 'Specific Objects' to describe three-dimensional works refusing painting's illusionism. His industrial fabrication and serial repetition of boxes and stacks became the defining grammar of Minimalist art."
+    },
+    {
+      "name": "Agnes Martin",
+      "birth_year": 1912,
+      "death_year": 2004,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Minimalism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Abstract Expressionism",
+          "confidence": 2
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Mark Rothko",
+        "Ad Reinhardt",
+        "Zen Buddhism"
+      ],
+      "influenced": [
+        "conceptual painting",
+        "contemporary meditative art"
+      ],
+      "key_works": [
+        "Friendship",
+        "The Tree",
+        "Gratitude",
+        "Untitled #10"
+      ],
+      "brief": "Canadian-American painter who distilled painting to horizontal pencil lines on pale grounds, evoking tranquility and infinity. Though grouped with Minimalists, she insisted her work expressed emotion and drew deeply on Taoist and Zen philosophy."
+    },
+    {
+      "name": "Thomas Mun",
+      "birth_year": 1571,
+      "death_year": 1641,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Mercantilism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early Modern",
+      "influences": [
+        "Gerard de Malynes",
+        "Edward Misselden"
+      ],
+      "influenced": [
+        "Adam Smith",
+        "Classical Economics"
+      ],
+      "key_works": [
+        "England's Treasure by Forraign Trade"
+      ],
+      "brief": "English mercantilist and East India Company director whose England's Treasure argued that national wealth depended on maintaining a positive trade balance. His work provided the most coherent early statement of mercantilist doctrine."
+    },
+    {
+      "name": "Jean-Baptiste Colbert",
+      "birth_year": 1619,
+      "death_year": 1683,
+      "domains": [
+        "Economics",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Mercantilism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early Modern",
+      "influences": [
+        "Cardinal Richelieu",
+        "Thomas Mun"
+      ],
+      "influenced": [
+        "economic nationalism",
+        "industrial policy",
+        "dirigisme"
+      ],
+      "key_works": [
+        "(administrative edicts and trade regulations)"
+      ],
+      "brief": "French statesman under Louis XIV who created the most systematic mercantilist state in history — building royal manufactures, regulating industry, and protecting French exports through tariffs. His policies made France the leading European power and gave 'Colbertism' to the economic vocabulary."
+    },
+    {
+      "name": "Stephanie Kelton",
+      "birth_year": 1969,
+      "death_year": null,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Modern Monetary Theory (MMT)",
+          "confidence": 3
+        },
+        {
+          "domain": "Economics",
+          "name": "Keynesian Economics",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Warren Mosler",
+        "Hyman Minsky",
+        "Abba Lerner"
+      ],
+      "influenced": [
+        "progressive economic policy",
+        "Green New Deal debates"
+      ],
+      "key_works": [
+        "The Deficit Myth"
+      ],
+      "brief": "American economist and leading popularizer of Modern Monetary Theory, which holds that currency-issuing governments cannot go broke in their own currency. Chief economic advisor to Bernie Sanders's 2016 campaign, she brought MMT from academic margins into mainstream policy debate."
+    },
+    {
+      "name": "Warren Mosler",
+      "birth_year": 1949,
+      "death_year": null,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Modern Monetary Theory (MMT)",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Abba Lerner",
+        "Hyman Minsky",
+        "Wynne Godley"
+      ],
+      "influenced": [
+        "Stephanie Kelton",
+        "L. Randall Wray",
+        "MMT movement"
+      ],
+      "key_works": [
+        "Soft Currency Economics",
+        "The 7 Deadly Innocent Frauds of Economic Policy"
+      ],
+      "brief": "American financier who originated Modern Monetary Theory in the early 1990s, arguing that for nations with sovereign currencies, money creation is not constrained by taxation revenues. His insights from bond trading formed the empirical foundation of MMT."
+    },
+    {
+      "name": "W. Brian Arthur",
+      "birth_year": 1945,
+      "death_year": null,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Complexity Economics",
+          "confidence": 3
+        },
+        {
+          "domain": "Economics",
+          "name": "Institutional Economics",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Kenneth Arrow",
+        "John Holland",
+        "Herbert Simon"
+      ],
+      "influenced": [
+        "Santa Fe Institute economists",
+        "technology economics",
+        "network effect theory"
+      ],
+      "key_works": [
+        "Increasing Returns and Path Dependence in the Economy",
+        "The Nature of Technology",
+        "Complexity and the Economy"
+      ],
+      "brief": "Irish economist who pioneered complexity economics and the theory of increasing returns — that technology and networks create path-dependent lock-in rather than equilibrium. His work at the Santa Fe Institute helped establish economics as a complex adaptive system."
+    },
+    {
+      "name": "Émile Zola",
+      "birth_year": 1840,
+      "death_year": 1902,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Naturalism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Realism",
+          "confidence": 2
+        }
+      ],
+      "era": "19th Century",
+      "influences": [
+        "Gustave Flaubert",
+        "Hippolyte Taine",
+        "Claude Bernard"
+      ],
+      "influenced": [
+        "Theodore Dreiser",
+        "Frank Norris",
+        "Upton Sinclair"
+      ],
+      "key_works": [
+        "Germinal",
+        "Nana",
+        "L'Assommoir",
+        "J'Accuse…!"
+      ],
+      "brief": "French novelist and founder of literary Naturalism — the application of scientific determinism to fiction. His Rougon-Macquart cycle traced how heredity and environment shaped one family across 20 generations. His open letter J'Accuse made him a hero of the Dreyfus Affair."
+    },
+    {
+      "name": "Edvard Munch",
+      "birth_year": 1863,
+      "death_year": 1944,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Expressionism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Symbolism",
+          "confidence": 2
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "Vincent van Gogh",
+        "Paul Gauguin",
+        "Ibsen",
+        "Strindberg"
+      ],
+      "influenced": [
+        "German Expressionism",
+        "Die Brücke",
+        "Egon Schiele"
+      ],
+      "key_works": [
+        "The Scream",
+        "The Madonna",
+        "Anxiety",
+        "The Dance of Life"
+      ],
+      "brief": "Norwegian painter whose anguished imagery of existential fear and death inaugurated Expressionism. The Scream (1893) became the iconic image of modern anxiety, and his raw psychological intensity influenced the German Expressionists."
+    },
+    {
+      "name": "Georges Braque",
+      "birth_year": 1882,
+      "death_year": 1963,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Cubism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Paul Cézanne",
+        "Henri Matisse"
+      ],
+      "influenced": [
+        "Juan Gris",
+        "Fernand Léger",
+        "collage tradition"
+      ],
+      "key_works": [
+        "Houses at l'Estaque",
+        "Violin and Candlestick",
+        "The Portuguese"
+      ],
+      "brief": "French painter who co-invented Cubism with Picasso between 1908 and 1914. Where Picasso was explosive, Braque was methodical — his Analytic Cubism fragmented objects into overlapping planes, and he invented the collage technique."
+    },
+    {
+      "name": "André Breton",
+      "birth_year": 1896,
+      "death_year": 1966,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Surrealism",
+          "confidence": 3
+        },
+        {
+          "domain": "Art & Literature",
+          "name": "Dadaism",
+          "confidence": 2
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Freud",
+        "Dada",
+        "Guillaume Apollinaire",
+        "Arthur Rimbaud"
+      ],
+      "influenced": [
+        "Salvador Dalí",
+        "René Magritte",
+        "Frida Kahlo",
+        "magic realism"
+      ],
+      "key_works": [
+        "Surrealist Manifesto",
+        "Nadja",
+        "Mad Love",
+        "Second Manifesto of Surrealism"
+      ],
+      "brief": "French poet and critic who founded Surrealism and wrote its defining manifestos. Drawing on Freudian dream theory, he promoted automatic writing and irrational imagery as routes to political and artistic revolution."
+    },
+    {
+      "name": "Mark Rothko",
+      "birth_year": 1903,
+      "death_year": 1970,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Abstract Expressionism",
+          "confidence": 3
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Friedrich Nietzsche",
+        "Clyfford Still",
+        "Matisse",
+        "Surrealism"
+      ],
+      "influenced": [
+        "Color Field painting",
+        "minimalist painting",
+        "installation art"
+      ],
+      "key_works": [
+        "Seagram Murals",
+        "Rothko Chapel",
+        "Orange and Yellow",
+        "No. 61 (Rust and Blue)"
+      ],
+      "brief": "Latvian-American painter whose large canvases of luminous, hovering color fields sought to evoke tragedy and the sublime without representation. He insisted his rectangles of color expressed fundamental human emotions — tragedy, ecstasy, doom — directly."
+    },
+    {
+      "name": "Roy Lichtenstein",
+      "birth_year": 1923,
+      "death_year": 1997,
+      "domains": [
+        "Art & Literature"
+      ],
+      "schools": [
+        {
+          "domain": "Art & Literature",
+          "name": "Pop Art",
+          "confidence": 3
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Andy Warhol",
+        "comic books",
+        "Cubism"
+      ],
+      "influenced": [
+        "Neo-Pop",
+        "street art",
+        "graphic design"
+      ],
+      "key_works": [
+        "Whaam!",
+        "Drowning Girl",
+        "Look Mickey",
+        "Brushstroke series"
+      ],
+      "brief": "American Pop artist who elevated comic strip imagery — Ben-Day dots, bold outlines, speech bubbles — into monumental paintings, raising sharp questions about originality, taste, and the line between high art and commercial culture."
+    },
+    {
+      "name": "Alfred Marshall",
+      "birth_year": 1842,
+      "death_year": 1924,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Neoclassical Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "Late 19th / Early 20th Century",
+      "influences": [
+        "John Stuart Mill",
+        "William Stanley Jevons",
+        "Léon Walras"
+      ],
+      "influenced": [
+        "John Maynard Keynes",
+        "A.C. Pigou",
+        "Cambridge economics tradition"
+      ],
+      "key_works": [
+        "Principles of Economics",
+        "Industry and Trade",
+        "Money, Credit and Commerce"
+      ],
+      "brief": "British economist who established Neoclassical economics as a rigorous discipline, introducing supply and demand curves, price elasticity, and consumer surplus. His Principles (1890) was the dominant economics textbook for a generation and trained Keynes."
+    },
+    {
+      "name": "Rosa Luxemburg",
+      "birth_year": 1871,
+      "death_year": 1919,
+      "domains": [
+        "Economics",
+        "Political Science"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Marxist Economics",
+          "confidence": 3
+        },
+        {
+          "domain": "Political Science",
+          "name": "Socialism",
+          "confidence": 3
+        }
+      ],
+      "era": "Early 20th Century",
+      "influences": [
+        "Karl Marx",
+        "Friedrich Engels"
+      ],
+      "influenced": [
+        "council communism",
+        "autonomist Marxism",
+        "left communism"
+      ],
+      "key_works": [
+        "The Accumulation of Capital",
+        "Reform or Revolution",
+        "The Russian Revolution"
+      ],
+      "brief": "Polish-German revolutionary who developed Marxist economics to explain imperialism — capitalism requires external markets to realize surplus value. She criticized both reformism and Lenin's vanguardism, arguing for spontaneous mass action and genuine socialist democracy."
+    },
+    {
+      "name": "Gary Becker",
+      "birth_year": 1930,
+      "death_year": 2014,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Chicago School / Monetarism",
+          "confidence": 3
+        }
+      ],
+      "era": "Mid 20th Century",
+      "influences": [
+        "Milton Friedman",
+        "George Stigler",
+        "T.W. Schultz"
+      ],
+      "influenced": [
+        "rational choice theory in sociology",
+        "human capital research",
+        "law and economics"
+      ],
+      "key_works": [
+        "The Economics of Discrimination",
+        "Human Capital",
+        "A Treatise on the Family"
+      ],
+      "brief": "Nobel Prize-winning economist who extended rational choice theory into crime, family, discrimination, and addiction. His human capital theory linked education to productivity, fundamentally reshaping both economics and social science."
+    },
+    {
+      "name": "Ha-Joon Chang",
+      "birth_year": 1963,
+      "death_year": null,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Development Economics",
+          "confidence": 3
+        },
+        {
+          "domain": "Economics",
+          "name": "Institutional Economics",
+          "confidence": 2
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Friedrich List",
+        "Karl Polanyi",
+        "Nicholas Kaldor"
+      ],
+      "influenced": [
+        "heterodox development economics",
+        "industrial policy debates"
+      ],
+      "key_works": [
+        "Kicking Away the Ladder",
+        "Bad Samaritans",
+        "23 Things They Don't Tell You About Capitalism"
+      ],
+      "brief": "South Korean economist who argues that rich countries used industrial policy and protectionism to develop, then preached free trade to developing nations. A leading heterodox critic of neoliberal development orthodoxy."
+    },
+    {
+      "name": "Richard Thaler",
+      "birth_year": 1945,
+      "death_year": null,
+      "domains": [
+        "Economics"
+      ],
+      "schools": [
+        {
+          "domain": "Economics",
+          "name": "Behavioral Economics",
+          "confidence": 3
+        }
+      ],
+      "era": "Contemporary",
+      "influences": [
+        "Daniel Kahneman",
+        "Amos Tversky",
+        "Herbert Simon"
+      ],
+      "influenced": [
+        "nudge policy",
+        "behavioral finance",
+        "libertarian paternalism"
+      ],
+      "key_works": [
+        "Nudge",
+        "Misbehaving",
+        "The Winner's Curse"
+      ],
+      "brief": "Nobel Prize-winning behavioral economist who documented systematic human irrationality — mental accounting, loss aversion, and the endowment effect. With Sunstein, he developed 'nudge theory': small choice-architecture changes guide behavior without restricting freedom."
+    }
+  ]
+}

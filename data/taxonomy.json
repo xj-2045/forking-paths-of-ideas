@@ -1,0 +1,923 @@
+{
+  "philosophy": {
+    "label": "Philosophy",
+    "color": "#6366f1",
+    "icon": "🧠",
+    "periods": [
+      {
+        "id": "ancient",
+        "label": "Ancient",
+        "years": "600 BCE – 529 CE",
+        "schools": [
+          {
+            "id": "pre_socratics",
+            "label": "Pre-Socratics",
+            "years": "~600–400 BCE",
+            "core_idea": "Rational, non-mythological explanations for nature; what is the fundamental substance of reality?",
+            "key_figures": ["Thales", "Heraclitus", "Parmenides", "Democritus", "Empedocles"],
+            "children": ["platonism", "atomism"],
+            "sep_link": "https://plato.stanford.edu/entries/presocratics/"
+          },
+          {
+            "id": "sophism",
+            "label": "Sophism",
+            "years": "~450–380 BCE",
+            "core_idea": "Relativism; rhetoric and persuasion over absolute truth; 'man is the measure of all things'",
+            "key_figures": ["Protagoras", "Gorgias", "Thrasymachus"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/sophists/"
+          },
+          {
+            "id": "platonism",
+            "label": "Platonism",
+            "years": "~428–347 BCE",
+            "core_idea": "Reality consists of eternal, abstract Forms; the visible world is mere shadow; knowledge through reason",
+            "key_figures": ["Plato", "Plotinus", "Speusippus"],
+            "children": ["neoplatonism", "idealism"],
+            "sep_link": "https://plato.stanford.edu/entries/platonism/"
+          },
+          {
+            "id": "aristotelianism",
+            "label": "Aristotelianism",
+            "years": "~384–322 BCE",
+            "core_idea": "Form is inseparable from matter; empirical observation; logic; virtue ethics; teleology",
+            "key_figures": ["Aristotle", "Theophrastus", "Alexander of Aphrodisias"],
+            "children": ["scholasticism", "virtue_ethics"],
+            "sep_link": "https://plato.stanford.edu/entries/aristotle/"
+          },
+          {
+            "id": "stoicism",
+            "label": "Stoicism",
+            "years": "~300 BCE – 200 CE",
+            "core_idea": "Virtue is the only good; accept what you cannot control; live according to nature and reason",
+            "key_figures": ["Zeno of Citium", "Epictetus", "Marcus Aurelius", "Seneca"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/stoicism/"
+          },
+          {
+            "id": "epicureanism",
+            "label": "Epicureanism",
+            "years": "~300 BCE – 200 CE",
+            "core_idea": "Pleasure (ataraxia) as the highest good; avoid pain; friendship, simple living, philosophical retreat",
+            "key_figures": ["Epicurus", "Lucretius"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/epicurus/"
+          },
+          {
+            "id": "pyrrhonism",
+            "label": "Skepticism / Pyrrhonism",
+            "years": "~360 BCE – 200 CE",
+            "core_idea": "Suspend judgment on all non-evident matters; appearances only; peace through non-assertion",
+            "key_figures": ["Pyrrho", "Sextus Empiricus", "Arcesilaus"],
+            "children": ["cartesian_skepticism"],
+            "sep_link": "https://plato.stanford.edu/entries/skepticism-ancient/"
+          },
+          {
+            "id": "neoplatonism",
+            "label": "Neoplatonism",
+            "years": "~205–529 CE",
+            "core_idea": "The One as ultimate reality; emanation of being; mystical union; synthesis of Plato with Eastern thought",
+            "key_figures": ["Plotinus", "Porphyry", "Proclus", "Iamblichus"],
+            "children": ["scholasticism"],
+            "sep_link": "https://plato.stanford.edu/entries/neoplatonism/"
+          }
+        ]
+      },
+      {
+        "id": "medieval",
+        "label": "Medieval",
+        "years": "500 – 1400 CE",
+        "schools": [
+          {
+            "id": "scholasticism",
+            "label": "Scholasticism",
+            "years": "1000–1400 CE",
+            "core_idea": "Synthesis of Christian theology with Aristotelian logic; faith and reason; university disputations",
+            "key_figures": ["Thomas Aquinas", "Anselm of Canterbury", "Peter Abelard", "Duns Scotus", "William of Ockham"],
+            "children": ["rationalism"],
+            "sep_link": "https://plato.stanford.edu/entries/medieval-philosophy/"
+          },
+          {
+            "id": "islamic_philosophy",
+            "label": "Islamic Philosophy",
+            "years": "800–1200 CE",
+            "core_idea": "Translation and synthesis of Greek thought; Aristotelian philosophy reconciled with Islam; optics, medicine, logic",
+            "key_figures": ["Avicenna", "Averroes", "Al-Ghazali", "Al-Farabi", "Averroes"],
+            "children": ["scholasticism"],
+            "sep_link": "https://plato.stanford.edu/entries/arabic-islamic/"
+          }
+        ]
+      },
+      {
+        "id": "early_modern",
+        "label": "Early Modern",
+        "years": "1500 – 1800",
+        "schools": [
+          {
+            "id": "rationalism",
+            "label": "Rationalism",
+            "years": "1600–1750",
+            "core_idea": "Reason, not sense experience, is the primary source of knowledge; innate ideas; deductive method",
+            "key_figures": ["René Descartes", "Baruch Spinoza", "Gottfried Leibniz"],
+            "children": ["german_idealism", "kantian"],
+            "sep_link": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+          },
+          {
+            "id": "empiricism",
+            "label": "Empiricism",
+            "years": "1620–1780",
+            "core_idea": "All knowledge derives from sensory experience; the mind begins as a blank slate; inductive method",
+            "key_figures": ["Francis Bacon", "John Locke", "George Berkeley", "David Hume"],
+            "children": ["logical_positivism", "pragmatism"],
+            "sep_link": "https://plato.stanford.edu/entries/rationalism-empiricism/"
+          },
+          {
+            "id": "social_contract",
+            "label": "Social Contract Theory",
+            "years": "1651–1762",
+            "core_idea": "Political authority derives from consent of the governed; natural rights; state as voluntary agreement",
+            "key_figures": ["Thomas Hobbes", "John Locke", "Jean-Jacques Rousseau"],
+            "children": ["classical_liberalism", "anarchism"],
+            "sep_link": "https://plato.stanford.edu/entries/contractarianism/"
+          }
+        ]
+      },
+      {
+        "id": "enlightenment",
+        "label": "Enlightenment",
+        "years": "1700 – 1800",
+        "schools": [
+          {
+            "id": "kantian",
+            "label": "Kantian Philosophy",
+            "years": "1781–1830",
+            "core_idea": "Synthetic a priori knowledge; the categorical imperative; phenomena vs. noumena; duty-based ethics",
+            "key_figures": ["Immanuel Kant", "J.G. Fichte"],
+            "children": ["german_idealism", "neo_kantianism", "deontological_ethics"],
+            "sep_link": "https://plato.stanford.edu/entries/kant/"
+          },
+          {
+            "id": "utilitarianism",
+            "label": "Utilitarianism",
+            "years": "1789–present",
+            "core_idea": "The greatest happiness for the greatest number; consequences determine morality; pleasure/pain calculus",
+            "key_figures": ["Jeremy Bentham", "John Stuart Mill", "Henry Sidgwick", "Peter Singer"],
+            "children": ["effective_altruism"],
+            "sep_link": "https://plato.stanford.edu/entries/utilitarianism-history/"
+          }
+        ]
+      },
+      {
+        "id": "nineteenth_century",
+        "label": "19th Century",
+        "years": "1800 – 1900",
+        "schools": [
+          {
+            "id": "german_idealism",
+            "label": "German Idealism",
+            "years": "1781–1860",
+            "core_idea": "Reality is fundamentally mental/spiritual; the Absolute; dialectical process of history and thought",
+            "key_figures": ["G.W.F. Hegel", "J.G. Fichte", "Friedrich Schelling", "Arthur Schopenhauer"],
+            "children": ["marxism", "existentialism", "british_idealism"],
+            "sep_link": "https://plato.stanford.edu/entries/german-idealism/"
+          },
+          {
+            "id": "pragmatism",
+            "label": "Pragmatism",
+            "years": "1870–1940",
+            "core_idea": "Truth is what works; ideas are tools for action; knowledge is inseparable from practice",
+            "key_figures": ["Charles Sanders Peirce", "William James", "John Dewey", "Richard Rorty"],
+            "children": ["neopragmatism"],
+            "sep_link": "https://plato.stanford.edu/entries/pragmatism/"
+          },
+          {
+            "id": "nietzschean",
+            "label": "Nietzschean Philosophy",
+            "years": "1872–1900",
+            "core_idea": "Will to power; death of God; eternal recurrence; the Übermensch; perspectivism; critique of morality",
+            "key_figures": ["Friedrich Nietzsche"],
+            "children": ["existentialism", "poststructuralism"],
+            "sep_link": "https://plato.stanford.edu/entries/nietzsche/"
+          }
+        ]
+      },
+      {
+        "id": "twentieth_century_analytic",
+        "label": "20th C Analytic",
+        "years": "1900 – 1980",
+        "schools": [
+          {
+            "id": "logical_positivism",
+            "label": "Logical Positivism / Vienna Circle",
+            "years": "1920–1950",
+            "core_idea": "Only empirically verifiable or logically necessary statements are meaningful; metaphysics is nonsense",
+            "key_figures": ["Moritz Schlick", "Rudolf Carnap", "A.J. Ayer", "Otto Neurath"],
+            "children": ["analytic_philosophy"],
+            "sep_link": "https://plato.stanford.edu/entries/logical-empiricism/"
+          },
+          {
+            "id": "analytic_philosophy",
+            "label": "Analytic Philosophy",
+            "years": "1900–present",
+            "core_idea": "Clarity of language; logical analysis; philosophical problems dissolved by careful argument",
+            "key_figures": ["Gottlob Frege", "Bertrand Russell", "G.E. Moore", "Ludwig Wittgenstein", "W.V.O. Quine", "Saul Kripke"],
+            "children": ["philosophy_of_language", "philosophy_of_mind"],
+            "sep_link": "https://plato.stanford.edu/entries/analysis/"
+          },
+          {
+            "id": "philosophy_of_language",
+            "label": "Philosophy of Language",
+            "years": "1900–present",
+            "core_idea": "How does language relate to the world? Meaning, reference, speech acts, ordinary language",
+            "key_figures": ["Ludwig Wittgenstein", "J.L. Austin", "Paul Grice", "Saul Kripke", "Hilary Putnam"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/language-thought/"
+          }
+        ]
+      },
+      {
+        "id": "twentieth_century_continental",
+        "label": "20th C Continental",
+        "years": "1900 – 1980",
+        "schools": [
+          {
+            "id": "phenomenology",
+            "label": "Phenomenology",
+            "years": "1900–1960",
+            "core_idea": "Return 'to the things themselves'; study of conscious experience from the first-person perspective; intentionality",
+            "key_figures": ["Edmund Husserl", "Martin Heidegger", "Maurice Merleau-Ponty", "Jean-Paul Sartre"],
+            "children": ["existentialism", "hermeneutics"],
+            "sep_link": "https://plato.stanford.edu/entries/phenomenology/"
+          },
+          {
+            "id": "existentialism",
+            "label": "Existentialism",
+            "years": "1840s–1970s",
+            "core_idea": "Existence precedes essence; radical freedom and responsibility; anxiety, authenticity, and the absurd",
+            "key_figures": ["Søren Kierkegaard", "Friedrich Nietzsche", "Martin Heidegger", "Jean-Paul Sartre", "Simone de Beauvoir", "Albert Camus"],
+            "children": ["poststructuralism"],
+            "sep_link": "https://plato.stanford.edu/entries/existentialism/"
+          },
+          {
+            "id": "critical_theory",
+            "label": "Critical Theory / Frankfurt School",
+            "years": "1930–present",
+            "core_idea": "Critique of ideology and domination; emancipatory social theory; culture industry; communicative reason",
+            "key_figures": ["Theodor Adorno", "Max Horkheimer", "Herbert Marcuse", "Walter Benjamin", "Jürgen Habermas"],
+            "children": ["poststructuralism"],
+            "sep_link": "https://plato.stanford.edu/entries/critical-theory/"
+          },
+          {
+            "id": "structuralism",
+            "label": "Structuralism",
+            "years": "1950–1970",
+            "core_idea": "Meaning arises from systems of difference; underlying structures shape culture, language, and mind",
+            "key_figures": ["Ferdinand de Saussure", "Claude Lévi-Strauss", "Louis Althusser", "Jacques Lacan"],
+            "children": ["poststructuralism"],
+            "sep_link": "https://plato.stanford.edu/entries/structuralism-mathematics/"
+          },
+          {
+            "id": "poststructuralism",
+            "label": "Post-Structuralism",
+            "years": "1966–present",
+            "core_idea": "Critique of fixed meaning; deconstruction; power/knowledge; the subject is decentered; no stable truth",
+            "key_figures": ["Jacques Derrida", "Michel Foucault", "Gilles Deleuze", "Jacques Lacan", "Roland Barthes"],
+            "children": ["postmodernism"],
+            "sep_link": "https://plato.stanford.edu/entries/poststructuralism/"
+          }
+        ]
+      },
+      {
+        "id": "contemporary",
+        "label": "Contemporary",
+        "years": "1970 – present",
+        "schools": [
+          {
+            "id": "postmodernism_phil",
+            "label": "Postmodernism",
+            "years": "1970–present",
+            "core_idea": "Rejection of grand narratives; local, plural truths; knowledge is always perspectival and power-laden",
+            "key_figures": ["Jean-François Lyotard", "Jean Baudrillard", "Gianni Vattimo"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/postmodernism/"
+          },
+          {
+            "id": "political_philosophy",
+            "label": "Political Philosophy (Analytic)",
+            "years": "1971–present",
+            "core_idea": "Justice, rights, and the good society; original position; veil of ignorance; libertarianism vs. egalitarianism",
+            "key_figures": ["John Rawls", "Robert Nozick", "Ronald Dworkin", "G.A. Cohen", "Derek Parfit"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/rawls/"
+          },
+          {
+            "id": "speculative_realism",
+            "label": "Speculative Realism / OOO",
+            "years": "2000–present",
+            "core_idea": "Critique of correlationism; objects have reality independent of human thought; flat ontology",
+            "key_figures": ["Quentin Meillassoux", "Graham Harman", "Ray Brassier"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/realism-sem-challenge/"
+          },
+          {
+            "id": "effective_altruism",
+            "label": "Effective Altruism",
+            "years": "2011–present",
+            "core_idea": "Do the most good possible with reason and evidence; global poverty, animal welfare, existential risk",
+            "key_figures": ["Peter Singer", "William MacAskill", "Toby Ord"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/altruism/"
+          }
+        ]
+      }
+    ]
+  },
+
+  "political_science": {
+    "label": "Political Science",
+    "color": "#ef4444",
+    "icon": "🏛️",
+    "periods": [
+      {
+        "id": "classical_political",
+        "label": "Classical",
+        "years": "500 BCE – 1500 CE",
+        "schools": [
+          {
+            "id": "classical_republicanism",
+            "label": "Classical Republicanism",
+            "years": "500 BCE – 500 CE",
+            "core_idea": "Civic virtue; mixed constitution; rule of law; the common good over private interest",
+            "key_figures": ["Cicero", "Polybius", "Machiavelli", "James Harrington"],
+            "children": ["classical_liberalism"],
+            "sep_link": "https://plato.stanford.edu/entries/republicanism/"
+          },
+          {
+            "id": "machiavellianism",
+            "label": "Machiavellianism / Realpolitik",
+            "years": "1513–present",
+            "core_idea": "Politics governed by power and self-interest, not morality; the prince must use force and cunning",
+            "key_figures": ["Niccolò Machiavelli", "Thomas Hobbes", "Carl Schmitt", "Henry Kissinger"],
+            "children": ["conservatism", "realism_ir"],
+            "sep_link": "https://plato.stanford.edu/entries/machiavelli/"
+          }
+        ]
+      },
+      {
+        "id": "early_modern_political",
+        "label": "Early Modern",
+        "years": "1500 – 1800",
+        "schools": [
+          {
+            "id": "absolutism",
+            "label": "Absolutism",
+            "years": "1600–1789",
+            "core_idea": "Sovereignty concentrated in the monarch; divine right of kings; Leviathan state to prevent civil war",
+            "key_figures": ["Thomas Hobbes", "Jean Bodin", "Jacques-Bénigne Bossuet"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/hobbes/"
+          },
+          {
+            "id": "classical_liberalism",
+            "label": "Classical Liberalism",
+            "years": "1689–1900",
+            "core_idea": "Individual liberty, private property, limited government, free markets, rule of law, natural rights",
+            "key_figures": ["John Locke", "Adam Smith", "John Stuart Mill", "Herbert Spencer", "Benjamin Constant"],
+            "children": ["libertarianism", "neoliberalism", "social_liberalism"],
+            "sep_link": "https://plato.stanford.edu/entries/liberalism/"
+          }
+        ]
+      },
+      {
+        "id": "nineteenth_political",
+        "label": "19th Century",
+        "years": "1800 – 1900",
+        "schools": [
+          {
+            "id": "conservatism",
+            "label": "Conservatism",
+            "years": "1790–present",
+            "core_idea": "Tradition and order over abstract reason; organic society; gradual change; institutions embody accumulated wisdom",
+            "key_figures": ["Edmund Burke", "Joseph de Maistre", "Benjamin Disraeli", "G.K. Chesterton", "Roger Scruton"],
+            "children": ["neoconservatism", "paleoconservatism"],
+            "sep_link": "https://plato.stanford.edu/entries/conservatism/"
+          },
+          {
+            "id": "marxism",
+            "label": "Marxism",
+            "years": "1848–present",
+            "core_idea": "Historical materialism; class struggle; capitalism's internal contradictions; proletarian revolution; communism",
+            "key_figures": ["Karl Marx", "Friedrich Engels", "Rosa Luxemburg", "Antonio Gramsci", "Louis Althusser"],
+            "children": ["leninism", "social_democracy", "western_marxism"],
+            "sep_link": "https://plato.stanford.edu/entries/marx/"
+          },
+          {
+            "id": "anarchism",
+            "label": "Anarchism",
+            "years": "1840–present",
+            "core_idea": "Abolition of all coercive authority; voluntary cooperation; state as oppressive; mutual aid",
+            "key_figures": ["Pierre-Joseph Proudhon", "Mikhail Bakunin", "Peter Kropotkin", "Emma Goldman", "Murray Bookchin"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/anarchism/"
+          },
+          {
+            "id": "nationalism",
+            "label": "Nationalism",
+            "years": "1800–present",
+            "core_idea": "The nation as the primary unit of political loyalty; self-determination; cultural and ethnic identity",
+            "key_figures": ["Johann Gottfried Herder", "Giuseppe Mazzini", "Ernest Renan"],
+            "children": ["fascism", "national_conservatism"],
+            "sep_link": "https://plato.stanford.edu/entries/nationalism/"
+          }
+        ]
+      },
+      {
+        "id": "twentieth_political",
+        "label": "20th Century",
+        "years": "1900 – 1980",
+        "schools": [
+          {
+            "id": "leninism",
+            "label": "Leninism / Communism",
+            "years": "1902–1991",
+            "core_idea": "Vanguard party; democratic centralism; imperialism as capitalism's highest stage; permanent revolution",
+            "key_figures": ["Vladimir Lenin", "Leon Trotsky", "Mao Zedong", "Ho Chi Minh", "Che Guevara"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/socialism/"
+          },
+          {
+            "id": "fascism",
+            "label": "Fascism / Totalitarianism",
+            "years": "1919–1945",
+            "core_idea": "Ultra-nationalism; authoritarian state; leader cult; violence as regenerative; anti-communism",
+            "key_figures": ["Benito Mussolini", "Adolf Hitler", "Carl Schmitt", "Georges Sorel"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/fascism/"
+          },
+          {
+            "id": "social_democracy",
+            "label": "Social Democracy",
+            "years": "1890–present",
+            "core_idea": "Parliamentary path to socialism; welfare state; mixed economy; class compromise; redistribution",
+            "key_figures": ["Eduard Bernstein", "Karl Kautsky", "Clement Attlee", "Olof Palme", "Tony Blair"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/socialism/"
+          },
+          {
+            "id": "libertarianism",
+            "label": "Libertarianism",
+            "years": "1940–present",
+            "core_idea": "Maximal individual freedom; non-aggression principle; minimal or no state; free markets as moral imperative",
+            "key_figures": ["Friedrich Hayek", "Milton Friedman", "Robert Nozick", "Murray Rothbard", "Ayn Rand"],
+            "children": ["anarcho_capitalism"],
+            "sep_link": "https://plato.stanford.edu/entries/libertarianism/"
+          }
+        ]
+      },
+      {
+        "id": "contemporary_political",
+        "label": "Contemporary",
+        "years": "1980 – present",
+        "schools": [
+          {
+            "id": "neoliberalism",
+            "label": "Neoliberalism",
+            "years": "1980–present",
+            "core_idea": "Free markets, deregulation, privatization, globalization; the Washington Consensus; market as social organizer",
+            "key_figures": ["Friedrich Hayek", "Milton Friedman", "Margaret Thatcher", "Ronald Reagan"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/justice-distributive/"
+          },
+          {
+            "id": "neoconservatism",
+            "label": "Neoconservatism",
+            "years": "1970–present",
+            "core_idea": "Democracy promotion abroad; strong military; critique of welfare state; nationalism with interventionism",
+            "key_figures": ["Irving Kristol", "Norman Podhoretz", "Paul Wolfowitz", "Dick Cheney", "Leo Strauss"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "communitarianism",
+            "label": "Communitarianism",
+            "years": "1980–present",
+            "core_idea": "Community and shared values over individual rights; critique of liberal atomism; the self is socially embedded",
+            "key_figures": ["Alasdair MacIntyre", "Michael Sandel", "Charles Taylor", "Amitai Etzioni"],
+            "children": [],
+            "sep_link": "https://plato.stanford.edu/entries/communitarianism/"
+          },
+          {
+            "id": "national_conservatism",
+            "label": "National Conservatism / Populism",
+            "years": "2010–present",
+            "core_idea": "Nation-state as the proper unit; sovereignty over globalism; cultural preservation; elite critique",
+            "key_figures": ["Yoram Hazony", "Viktor Orbán", "Steve Bannon", "Patrick Deneen"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "accelerationism",
+            "label": "Accelerationism",
+            "years": "2010–present",
+            "core_idea": "Speed up capitalism's or technology's contradictions to hasten systemic change; left and right variants",
+            "key_figures": ["Nick Land", "Mark Fisher", "Benjamin Noys"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      }
+    ]
+  },
+
+  "economics": {
+    "label": "Economics",
+    "color": "#f59e0b",
+    "icon": "📊",
+    "periods": [
+      {
+        "id": "classical_econ",
+        "label": "Classical",
+        "years": "1776 – 1870",
+        "schools": [
+          {
+            "id": "classical_economics",
+            "label": "Classical Economics",
+            "years": "1776–1870",
+            "core_idea": "Labor theory of value; free markets; comparative advantage; capital accumulation; self-interest as social good",
+            "key_figures": ["Adam Smith", "David Ricardo", "Thomas Malthus", "James Mill", "John Stuart Mill"],
+            "children": ["marxist_economics", "neoclassical_economics"],
+            "sep_link": "https://plato.stanford.edu/entries/economics/"
+          },
+          {
+            "id": "mercantilism",
+            "label": "Mercantilism",
+            "years": "1500–1776",
+            "core_idea": "National wealth through trade surplus; export more than import; state intervention for economic power",
+            "key_figures": ["Jean-Baptiste Colbert", "Thomas Mun"],
+            "children": ["classical_economics"],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "late_nineteenth_econ",
+        "label": "Late 19th Century",
+        "years": "1848 – 1900",
+        "schools": [
+          {
+            "id": "marxist_economics",
+            "label": "Marxist Economics",
+            "years": "1848–present",
+            "core_idea": "Surplus value; exploitation; capital as social relation; crisis theory; historical materialism in economics",
+            "key_figures": ["Karl Marx", "Friedrich Engels", "Rosa Luxemburg", "Rudolf Hilferding"],
+            "children": ["dependency_theory"],
+            "sep_link": "https://plato.stanford.edu/entries/marx/"
+          },
+          {
+            "id": "neoclassical_economics",
+            "label": "Neoclassical Economics",
+            "years": "1870–present",
+            "core_idea": "Marginal utility; supply and demand; rational actors; equilibrium; mathematics as method",
+            "key_figures": ["William Stanley Jevons", "Carl Menger", "Léon Walras", "Alfred Marshall", "Arthur Pigou"],
+            "children": ["keynesian_economics", "chicago_school", "austrian_school"],
+            "sep_link": null
+          },
+          {
+            "id": "german_historical",
+            "label": "German Historical School",
+            "years": "1843–1920",
+            "core_idea": "Economic laws are historically contingent; inductive method; national economy; role of institutions",
+            "key_figures": ["Friedrich List", "Gustav Schmoller", "Max Weber", "Werner Sombart"],
+            "children": ["institutional_economics"],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "early_twentieth_econ",
+        "label": "Early 20th Century",
+        "years": "1900 – 1950",
+        "schools": [
+          {
+            "id": "institutional_economics",
+            "label": "Institutional Economics",
+            "years": "1898–present",
+            "core_idea": "Institutions shape economic behavior; critique of homo economicus; habits, power, and social structure",
+            "key_figures": ["Thorstein Veblen", "John R. Commons", "Wesley Mitchell", "John Kenneth Galbraith"],
+            "children": ["behavioral_economics"],
+            "sep_link": null
+          },
+          {
+            "id": "austrian_school",
+            "label": "Austrian School",
+            "years": "1871–present",
+            "core_idea": "Subjective value; entrepreneurship; market as discovery process; critique of central planning; praxeology",
+            "key_figures": ["Carl Menger", "Ludwig von Mises", "Friedrich Hayek", "Murray Rothbard", "Israel Kirzner"],
+            "children": ["libertarianism"],
+            "sep_link": null
+          },
+          {
+            "id": "keynesian_economics",
+            "label": "Keynesian Economics",
+            "years": "1936–present",
+            "core_idea": "Aggregate demand determines output; markets can fail; fiscal stimulus in recessions; unemployment is not voluntary",
+            "key_figures": ["John Maynard Keynes", "John Hicks", "Paul Samuelson", "Franco Modigliani", "Joseph Stiglitz"],
+            "children": ["post_keynesian", "new_keynesian"],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "late_twentieth_econ",
+        "label": "Late 20th Century",
+        "years": "1950 – 2000",
+        "schools": [
+          {
+            "id": "chicago_school",
+            "label": "Chicago School / Monetarism",
+            "years": "1950–present",
+            "core_idea": "Free markets; price signals; monetary policy over fiscal; rational expectations; deregulation",
+            "key_figures": ["Milton Friedman", "George Stigler", "Gary Becker", "Eugene Fama", "Robert Lucas"],
+            "children": ["neoliberalism"],
+            "sep_link": null
+          },
+          {
+            "id": "development_economics",
+            "label": "Development Economics",
+            "years": "1950–present",
+            "core_idea": "Why are some nations poor? Structural transformation; dependency; capabilities approach; foreign aid",
+            "key_figures": ["W. Arthur Lewis", "Amartya Sen", "Raúl Prebisch", "Jeffrey Sachs", "Daron Acemoglu"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "behavioral_economics",
+            "label": "Behavioral Economics",
+            "years": "1970–present",
+            "core_idea": "People are not fully rational; cognitive biases; heuristics; nudges; prospect theory",
+            "key_figures": ["Daniel Kahneman", "Amos Tversky", "Richard Thaler", "Robert Shiller", "Dan Ariely"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "contemporary_econ",
+        "label": "Contemporary",
+        "years": "2000 – present",
+        "schools": [
+          {
+            "id": "modern_monetary",
+            "label": "Modern Monetary Theory (MMT)",
+            "years": "1990–present",
+            "core_idea": "Monetary sovereign governments cannot run out of money; deficit spending limited by inflation, not solvency",
+            "key_figures": ["Warren Mosler", "L. Randall Wray", "Stephanie Kelton"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "complexity_economics",
+            "label": "Complexity Economics",
+            "years": "1990–present",
+            "core_idea": "Economy as evolving complex system; emergent phenomena; agent-based models; non-equilibrium dynamics",
+            "key_figures": ["W. Brian Arthur", "Eric Beinhocker"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      }
+    ]
+  },
+
+  "art_literature": {
+    "label": "Art & Literature",
+    "color": "#10b981",
+    "icon": "🎨",
+    "periods": [
+      {
+        "id": "romanticism_era",
+        "label": "Romantic Era",
+        "years": "1770 – 1850",
+        "schools": [
+          {
+            "id": "romanticism",
+            "label": "Romanticism",
+            "years": "1770–1850",
+            "core_idea": "Emotion over reason; nature; the sublime; individual genius; nationalism; reaction against industrialism",
+            "key_figures": ["William Blake", "William Wordsworth", "Samuel Taylor Coleridge", "John Keats", "Percy Bysshe Shelley", "Lord Byron", "Caspar David Friedrich", "Eugene Delacroix"],
+            "children": ["symbolism", "gothic"],
+            "sep_link": null
+          },
+          {
+            "id": "gothic",
+            "label": "Gothic Literature",
+            "years": "1764–1900",
+            "core_idea": "Horror, the supernatural, decay, the uncanny; psychological terror; transgression",
+            "key_figures": ["Horace Walpole", "Mary Shelley", "Edgar Allan Poe", "Bram Stoker", "Oscar Wilde"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "realist_era",
+        "label": "Realist Era",
+        "years": "1830 – 1900",
+        "schools": [
+          {
+            "id": "realism_art",
+            "label": "Realism",
+            "years": "1830–1900",
+            "core_idea": "Faithful representation of social reality; ordinary people and their struggles; documentary precision",
+            "key_figures": ["Honoré Daumier", "Gustave Courbet", "Honoré de Balzac", "Gustave Flaubert", "Leo Tolstoy", "Fyodor Dostoevsky"],
+            "children": ["naturalism", "social_realism"],
+            "sep_link": null
+          },
+          {
+            "id": "naturalism",
+            "label": "Naturalism",
+            "years": "1865–1900",
+            "core_idea": "Scientific determinism; heredity and environment shape character; unflinching depiction of suffering and poverty",
+            "key_figures": ["Émile Zola", "Guy de Maupassant", "Stephen Crane", "Thomas Hardy"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "symbolism",
+            "label": "Symbolism",
+            "years": "1880–1910",
+            "core_idea": "Suggestion over statement; symbols to convey subjective states; the spiritual and ineffable; synesthesia",
+            "key_figures": ["Charles Baudelaire", "Paul Verlaine", "Arthur Rimbaud", "Stéphane Mallarmé", "W.B. Yeats"],
+            "children": ["modernism"],
+            "sep_link": null
+          },
+          {
+            "id": "impressionism",
+            "label": "Impressionism",
+            "years": "1860–1890",
+            "core_idea": "Capture fleeting moments of light; subjective perception; loose brushwork; ordinary subjects",
+            "key_figures": ["Claude Monet", "Pierre-Auguste Renoir", "Edgar Degas", "Édouard Manet", "Paul Cézanne"],
+            "children": ["post_impressionism"],
+            "sep_link": null
+          },
+          {
+            "id": "post_impressionism",
+            "label": "Post-Impressionism",
+            "years": "1886–1910",
+            "core_idea": "Beyond visual impression; structure, emotion, or symbolic content; bridge to modernism",
+            "key_figures": ["Paul Cézanne", "Vincent van Gogh", "Paul Gauguin", "Georges Seurat"],
+            "children": ["expressionism", "cubism", "fauvism"],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "modernist_era",
+        "label": "Modernist Era",
+        "years": "1890 – 1945",
+        "schools": [
+          {
+            "id": "modernism",
+            "label": "Modernism",
+            "years": "1890–1940",
+            "core_idea": "Break with tradition; stream of consciousness; fragmentation; self-referential form; the shock of the new",
+            "key_figures": ["James Joyce", "Virginia Woolf", "T.S. Eliot", "Ezra Pound", "Franz Kafka", "Marcel Proust", "Thomas Mann", "Samuel Beckett"],
+            "children": ["postmodernism_art"],
+            "sep_link": null
+          },
+          {
+            "id": "expressionism",
+            "label": "Expressionism",
+            "years": "1905–1930",
+            "core_idea": "Distort reality to express emotion; psychological inner states; anxiety, alienation, the city",
+            "key_figures": ["Ernst Ludwig Kirchner", "Edvard Munch", "Egon Schiele", "Oskar Kokoschka", "Franz Marc", "Franz Kafka"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "cubism",
+            "label": "Cubism",
+            "years": "1907–1922",
+            "core_idea": "Multiple perspectives simultaneously; fragmented forms; rejection of single-point perspective",
+            "key_figures": ["Pablo Picasso", "Georges Braque", "Fernand Léger", "Juan Gris"],
+            "children": ["abstract_art"],
+            "sep_link": null
+          },
+          {
+            "id": "dadaism",
+            "label": "Dadaism",
+            "years": "1916–1924",
+            "core_idea": "Anti-war; anti-bourgeois; nonsense as protest; rejection of reason; readymades; anarchy of art",
+            "key_figures": ["Marcel Duchamp", "Tristan Tzara", "Hugo Ball", "Hannah Höch", "Man Ray"],
+            "children": ["surrealism"],
+            "sep_link": null
+          },
+          {
+            "id": "surrealism",
+            "label": "Surrealism",
+            "years": "1924–1960",
+            "core_idea": "Unleash the unconscious; dreamlike imagery; automatic writing; the irrational as revolutionary force",
+            "key_figures": ["André Breton", "Salvador Dalí", "René Magritte", "Max Ernst", "Joan Miró", "Luis Buñuel"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "harlem_renaissance",
+            "label": "Harlem Renaissance",
+            "years": "1920–1940",
+            "core_idea": "African American cultural, artistic and intellectual life; racial pride; new black identity; jazz age",
+            "key_figures": ["Langston Hughes", "Zora Neale Hurston", "Countee Cullen", "Jean Toomer", "Aaron Douglas"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "mid_twentieth_art",
+        "label": "Mid 20th Century",
+        "years": "1945 – 1970",
+        "schools": [
+          {
+            "id": "abstract_expressionism",
+            "label": "Abstract Expressionism",
+            "years": "1943–1960",
+            "core_idea": "Spontaneous, emotional mark-making; the act of painting as subject; large-scale; New York School",
+            "key_figures": ["Jackson Pollock", "Mark Rothko", "Willem de Kooning", "Franz Kline", "Lee Krasner"],
+            "children": ["pop_art", "minimalism"],
+            "sep_link": null
+          },
+          {
+            "id": "beat_generation",
+            "label": "Beat Generation",
+            "years": "1950–1965",
+            "core_idea": "Rejection of materialism and conformity; spontaneity; jazz-influenced prose; drugs, travel, sexuality",
+            "key_figures": ["Jack Kerouac", "Allen Ginsberg", "William S. Burroughs", "Lawrence Ferlinghetti"],
+            "children": ["postmodernism_art"],
+            "sep_link": null
+          },
+          {
+            "id": "pop_art",
+            "label": "Pop Art",
+            "years": "1955–1970",
+            "core_idea": "Elevate mass culture imagery; blur art/commercial divide; consumerism; celebrity; irony",
+            "key_figures": ["Andy Warhol", "Roy Lichtenstein", "Jasper Johns", "Richard Hamilton", "Claes Oldenburg"],
+            "children": ["postmodernism_art"],
+            "sep_link": null
+          },
+          {
+            "id": "social_realism",
+            "label": "Social Realism",
+            "years": "1930–1960",
+            "core_idea": "Art as political tool; depict working class struggles; anti-fascism; collective over individual",
+            "key_figures": ["Diego Rivera", "Ben Shahn", "Dorothea Lange", "John Steinbeck", "Bertolt Brecht"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      },
+      {
+        "id": "postmodern_art_era",
+        "label": "Postmodern Era",
+        "years": "1960 – present",
+        "schools": [
+          {
+            "id": "postmodernism_art",
+            "label": "Postmodernism",
+            "years": "1960–present",
+            "core_idea": "Pastiche, parody, self-reference; collapse of high/low culture; unreliable narrator; fragmentation; intertextuality",
+            "key_figures": ["Thomas Pynchon", "Don DeLillo", "David Foster Wallace", "Umberto Eco", "Vladimir Nabokov", "Jorge Luis Borges"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "magical_realism",
+            "label": "Magical Realism",
+            "years": "1955–present",
+            "core_idea": "Magic woven seamlessly into realistic narrative; Latin American roots; the mythic and the mundane coexist",
+            "key_figures": ["Gabriel García Márquez", "Jorge Luis Borges", "Isabel Allende", "Günter Grass", "Salman Rushdie"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "minimalism_art",
+            "label": "Minimalism",
+            "years": "1960–present",
+            "core_idea": "Strip art to essentials; geometric abstraction; industrial materials; objecthood over illusion",
+            "key_figures": ["Donald Judd", "Dan Flavin", "Agnes Martin", "Carl Andre", "Frank Stella"],
+            "children": [],
+            "sep_link": null
+          },
+          {
+            "id": "conceptual_art",
+            "label": "Conceptual Art",
+            "years": "1965–present",
+            "core_idea": "The idea is the work; dematerialization of the art object; institutional critique",
+            "key_figures": ["Sol LeWitt", "Joseph Kosuth", "Lawrence Weiner", "Yoko Ono"],
+            "children": [],
+            "sep_link": null
+          }
+        ]
+      }
+    ]
+  }
+}

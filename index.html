@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forking Paths of Ideas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background: #0d0d0f;
+      color: #e5e7eb;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Scrollbars */
+    ::-webkit-scrollbar { width: 4px; height: 4px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #333; border-radius: 2px; }
+    ::-webkit-scrollbar-thumb:hover { background: #555; }
+
+    /* Layout */
+    #layout {
+      display: grid;
+      grid-template-rows: 52px 1fr;
+      grid-template-columns: 200px 1fr;
+      height: 100vh;
+    }
+    #header { grid-column: 1 / -1; }
+    #sidebar { grid-row: 2; overflow-y: auto; }
+    #main { grid-row: 2; overflow-y: auto; }
+
+    /* Active tab */
+    .active-tab {
+      color: white !important;
+      border-bottom: 2px solid white;
+    }
+
+    /* Timeline */
+    #timeline {
+      display: flex;
+      gap: 0;
+      align-items: flex-end;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .timeline-period {
+      padding: 8px 16px;
+      border-bottom: 2px solid #ffffff15;
+      transition: border-color 0.2s;
+      min-width: 100px;
+    }
+    .timeline-period:hover { border-color: #ffffff44; }
+    .timeline-arrow { color: #444; font-size: 14px; padding: 0 4px; padding-bottom: 12px; }
+
+    /* Spinner */
+    .spinner {
+      width: 24px; height: 24px;
+      border: 2px solid #ffffff15;
+      border-top-color: #6366f1;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin: 0 auto;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* line clamp */
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Modal backdrop */
+    #settings-modal { backdrop-filter: blur(4px); }
+
+    /* Search suggestions */
+    #suggestions {
+      position: absolute;
+      top: 100%;
+      left: 0; right: 0;
+      background: #1a1a1f;
+      border: 1px solid #2a2a35;
+      border-radius: 12px;
+      margin-top: 4px;
+      z-index: 50;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+
+<div id="layout">
+
+  <!-- ── Header ─────────────────────────────────────────────────────────── -->
+  <header id="header" class="flex items-center gap-4 px-4 border-b border-white/5" style="background: #0d0d0fcc; backdrop-filter: blur(12px);">
+
+    <div class="flex items-center gap-2 flex-shrink-0">
+      <span class="text-lg">🧭</span>
+      <span class="font-bold text-white text-sm tracking-tight">Forking Paths of Ideas</span>
+    </div>
+
+    <!-- Search -->
+    <div id="search-container" class="relative flex-1 max-w-lg">
+      <div class="flex items-center gap-2 rounded-xl px-3 py-1.5" style="background: #1a1a1f; border: 1px solid #2a2a35;">
+        <span class="text-gray-500 text-sm">🔍</span>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Search any thinker, artist, economist, philosopher…"
+          class="flex-1 bg-transparent text-sm text-white outline-none placeholder-gray-600"
+          autocomplete="off"
+        />
+        <kbd class="text-xs text-gray-600 border border-gray-700 rounded px-1">⏎</kbd>
+      </div>
+      <div id="suggestions" class="hidden"></div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="flex gap-0 border-b border-transparent flex-shrink-0">
+      <button id="tab-overview" onclick="showOverview()"
+        class="active-tab px-4 py-2 text-sm font-medium text-gray-400 transition-colors border-b-2 border-transparent">
+        Overview
+      </button>
+      <button id="tab-profile" onclick="showProfile()"
+        class="px-4 py-2 text-sm font-medium text-gray-400 transition-colors border-b-2 border-transparent">
+        Person
+      </button>
+    </div>
+
+    <!-- Settings -->
+    <button onclick="openSettings()" class="flex-shrink-0 flex items-center gap-1.5 text-xs text-gray-500 hover:text-white transition-colors">
+      <span id="api-indicator" title="API status">○</span>
+      <span>⚙</span>
+    </button>
+
+  </header>
+
+  <!-- ── Sidebar ─────────────────────────────────────────────────────────── -->
+  <aside id="sidebar" class="p-3 space-y-1 border-r border-white/5">
+    <div class="text-xs font-bold uppercase tracking-widest text-gray-600 px-3 py-2">Domains</div>
+    <div id="domain-nav" class="space-y-1"></div>
+
+    <div class="pt-4 px-3">
+      <div class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-2">Quick lookup</div>
+      <div id="quick-lookup-list" class="space-y-1"></div>
+    </div>
+  </aside>
+
+  <!-- ── Main ───────────────────────────────────────────────────────────── -->
+  <main id="main" class="flex flex-col">
+
+    <!-- Overview panel -->
+    <div id="overview-panel" class="flex flex-col h-full">
+      <!-- Timeline strip -->
+      <div class="px-5 py-3 border-b border-white/5" style="background: #0d0d0f;">
+        <div id="timeline" class="text-xs"></div>
+      </div>
+      <!-- Schools -->
+      <div id="schools-container" class="flex-1 overflow-y-auto p-5"></div>
+    </div>
+
+    <!-- Profile panel -->
+    <div id="profile-panel" class="hidden flex-1 overflow-y-auto p-5">
+      <div class="flex items-center justify-center h-48 text-gray-600">
+        <div class="text-center">
+          <div class="text-4xl mb-3">🔍</div>
+          <p class="text-sm">Search for a thinker to see their profile</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ── Settings Modal ──────────────────────────────────────────────────────── -->
+<div id="settings-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center" style="background: rgba(0,0,0,0.7);">
+  <div class="rounded-2xl p-6 w-full max-w-md" style="background: #1a1a1f; border: 1px solid #2a2a35;">
+    <div class="flex items-center justify-between mb-5">
+      <h2 class="font-bold text-white">Settings</h2>
+      <button onclick="closeSettings()" class="text-gray-500 hover:text-white text-lg leading-none">×</button>
+    </div>
+
+    <div class="space-y-4">
+      <div>
+        <label class="block text-xs font-bold uppercase tracking-widest text-gray-500 mb-2">
+          Anthropic API Key
+        </label>
+        <div class="flex gap-2">
+          <input
+            id="api-key-input"
+            type="password"
+            placeholder="sk-ant-…"
+            class="flex-1 rounded-lg px-3 py-2 text-sm text-white outline-none"
+            style="background: #0d0d0f; border: 1px solid #2a2a35;"
+          />
+          <button onclick="clearApiKey()" class="px-3 py-2 rounded-lg text-xs text-gray-400 hover:text-white border border-gray-700 hover:border-gray-500 transition-colors">
+            Clear
+          </button>
+        </div>
+        <p class="text-xs text-gray-600 mt-2">
+          Used to look up thinkers not in the local database. Stored locally in your browser.
+          Get a key at <span class="text-gray-400">console.anthropic.com</span>
+        </p>
+      </div>
+
+      <div class="pt-2 flex gap-2 justify-end">
+        <button onclick="closeSettings()" class="px-4 py-2 rounded-lg text-sm text-gray-400 hover:text-white transition-colors">
+          Cancel
+        </button>
+        <button onclick="saveSettings()" class="px-4 py-2 rounded-lg text-sm font-medium text-white transition-colors" style="background: #6366f1">
+          Save
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Scripts ─────────────────────────────────────────────────────────────── -->
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
