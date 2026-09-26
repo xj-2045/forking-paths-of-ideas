@@ -73,3 +73,7 @@ flowchart TD
 | Lookup cache | `sessionStorage` — per session |
 | Venn diagram | SVG circles + absolute-positioned HTML |
 | Data | Static JSON — version-controlled, no database |
+
+## License
+
+MIT — see [LICENSE](LICENSE).
