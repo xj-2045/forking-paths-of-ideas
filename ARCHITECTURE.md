@@ -20,7 +20,7 @@ flowchart TD
     %% ── Frontend App ──────────────────────────────────────────────────────
     subgraph Frontend["🖥️  Browser — Frontend"]
         AppJS["js/app.js\n─────────────────\nrenderDomainNav()\nrenderTimeline()\nrenderSchoolGrid()\nopenSchoolDetail()\nrenderVennDiagram()\nsearchPerson()\nrenderProfile()"]
-        ApiJS["js/api.js\n─────────────────\nlookupPersonWithClaude()\n· Structured JSON prompt\n· claude-sonnet-4-6\n· Error handling"]
+        ApiJS["js/api.js\n─────────────────\nlookupPersonWithClaude()\n· Structured JSON prompt\n· claude-sonnet-5-5\n· Error handling"]
     end
 
     %% ── Data Layer ────────────────────────────────────────────────────────
@@ -37,7 +37,7 @@ flowchart TD
 
     %% ── External Services ─────────────────────────────────────────────────
     subgraph External["🌐  External Services"]
-        Claude["Anthropic API\nclaude-sonnet-4-6\nPOST /v1/messages\nReturns structured JSON\nfor unknown thinkers"]
+        Claude["Anthropic API\nclaude-sonnet-5-5\nPOST /v1/messages\nReturns structured JSON\nfor unknown thinkers"]
         SEP["Stanford Encyclopedia\nof Philosophy\nSEP links per school"]
     end
 
@@ -123,7 +123,7 @@ Ideology Explorer/
 |----------|--------|--------|
 | Hosting | Vercel static | Zero backend, instant deploy |
 | Styling | Tailwind CSS (CDN) | No build step needed |
-| AI model | claude-sonnet-4-6 | Best accuracy for intellectual history |
+| AI model | claude-sonnet-5-5 | Best accuracy for intellectual history |
 | API key storage | localStorage | Stays in user's browser, never hits server |
 | Lookup cache | sessionStorage | Avoids redundant API calls per session |
 | Venn diagram | SVG circles + absolute HTML chips | Clean rendering without canvas or charting libs |

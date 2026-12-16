@@ -24,7 +24,7 @@ flowchart TD
 
     subgraph Frontend["🖥️  Browser — Frontend"]
         AppJS["js/app.js\n─────────────────\nrenderDomainNav()\nrenderTimeline()\nrenderSchoolGrid()\nopenSchoolDetail()\nrenderVennDiagram()\nsearchPerson()\nrenderProfile()"]
-        ApiJS["js/api.js\n─────────────────\nlookupPersonWithClaude()\n· Structured JSON prompt\n· claude-sonnet-4-6\n· Error handling"]
+        ApiJS["js/api.js\n─────────────────\nlookupPersonWithClaude()\n· Structured JSON prompt\n· claude-sonnet-5-5\n· Error handling"]
     end
 
     subgraph Data["📦  Static Data"]
@@ -38,7 +38,7 @@ flowchart TD
     end
 
     subgraph External["🌐  External"]
-        Claude["Anthropic API\nclaude-sonnet-4-6\nUnknown thinker lookup\nReturns structured JSON"]
+        Claude["Anthropic API\nclaude-sonnet-5-5\nUnknown thinker lookup\nReturns structured JSON"]
         SEP["Stanford Encyclopedia\nof Philosophy\nPer-school reference links"]
     end
 
@@ -68,7 +68,7 @@ flowchart TD
 |-------|--------|
 | Hosting | Vercel (static) |
 | Styling | Tailwind CSS via CDN |
-| AI fallback | Anthropic API · `claude-sonnet-4-6` |
+| AI fallback | Anthropic API · `claude-sonnet-5-5` |
 | API key storage | `localStorage` — stays in your browser |
 | Lookup cache | `sessionStorage` — per session |
 | Venn diagram | SVG circles + absolute-positioned HTML |

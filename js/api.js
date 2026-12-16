@@ -42,11 +42,12 @@ async function lookupPersonWithClaude(name, apiKey) {
       'Content-Type': 'application/json',
       'x-api-key': apiKey,
       'anthropic-version': '2023-06-01',
-      'anthropic-dangerous-direct-browser-calls': 'true'
+      'anthropic-dangerous-direct-browser-access': 'true'
     },
     body: JSON.stringify({
-      model: 'claude-sonnet-4-6',
+      model: 'claude-sonnet-5-5',
       max_tokens: 1024,
+      thinking: { type: 'between_tools' },
       system: SYSTEM_PROMPT,
       messages: [{ role: 'user', content: `Tell me about: ${name}` }]
     })
@@ -60,7 +61,7 @@ async function lookupPersonWithClaude(name, apiKey) {
   }
 
   const data = await response.json();
-  const text = data.content?.[0]?.text || '';
+  const text = data.content?.find(block => block.type === 'text')?.text || '';
 
   let figure;
   try {
