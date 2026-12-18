@@ -67,6 +67,12 @@ function selectDomain(key) {
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
+// Model replies, error text and typed names are untrusted: esc() before they go into HTML.
+const ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ESC_MAP[c]);
+// A string argument inside an onclick="..." attribute: a JS literal first, then HTML-escaped.
+const jsArg = v => esc(JSON.stringify(String(v ?? '')));
+
 // Returns { school, domain, domainKey, periodIndex } or null
 function findSchoolInTaxonomy(schoolLabel) {
   for (const [domainKey, domain] of Object.entries(taxonomy)) {
@@ -156,7 +162,7 @@ function renderSchoolCard(school, color) {
     <div class="school-card rounded-xl p-4 cursor-pointer transition-all hover:scale-[1.01]"
          style="background:${color}08;border:1px solid ${color}22"
          onmouseover="this.style.borderColor='${color}55'" onmouseout="this.style.borderColor='${color}22'"
-         onclick="openSchoolDetail('${school.label.replace(/'/g, "\\'")}')">
+         onclick="openSchoolDetail(${jsArg(school.label)})">
       <div class="flex items-start justify-between gap-3 mb-2">
         <div>
           <h3 class="font-semibold text-white text-sm">${school.label}</h3>
@@ -169,11 +175,11 @@ function renderSchoolCard(school, color) {
       ${names.length > 0 ? `
         <div class="flex flex-wrap gap-1.5">
           ${names.map(name => `
-            <button onclick="event.stopPropagation();searchPerson('${name.replace(/'/g, "\\'")}')"
+            <button onclick="event.stopPropagation();searchPerson(${jsArg(name)})"
               class="figure-chip text-xs px-2 py-0.5 rounded-full transition-all hover:text-white"
               style="background:${color}15;color:${color}cc;border:1px solid ${color}33"
               onmouseover="this.style.background='${color}35'" onmouseout="this.style.background='${color}15'"
-            >${name}</button>
+            >${esc(name)}</button>
           `).join('')}
         </div>` : ''}
     </div>
@@ -282,27 +288,27 @@ function openSchoolDetail(schoolLabel) {
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-2">Evolved from</div>
             ${parentSchools.length ? parentSchools.map(n => `
-              <button onclick="openSchoolDetail('${n.replace(/'/g, "\\'")}')"
+              <button onclick="openSchoolDetail(${jsArg(n)})"
                 class="block text-xs mb-1 hover:text-white transition-colors text-left" style="color:${color}99">
-                ← ${n}
+                ← ${esc(n)}
               </button>`).join('') : '<span class="text-xs text-gray-700 italic">Origin movement</span>'}
           </div>
 
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-2">In tension with</div>
             ${contemporaneous.slice(0, 3).length ? contemporaneous.slice(0, 3).map(n => `
-              <button onclick="openSchoolDetail('${n.replace(/'/g, "\\'")}')"
+              <button onclick="openSchoolDetail(${jsArg(n)})"
                 class="block text-xs mb-1 text-gray-500 hover:text-white transition-colors text-left">
-                ↔ ${n}
+                ↔ ${esc(n)}
               </button>`).join('') : '<span class="text-xs text-gray-700 italic">—</span>'}
           </div>
 
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-gray-600 mb-2">Led to</div>
             ${childSchools.length ? childSchools.map(n => `
-              <button onclick="openSchoolDetail('${n.replace(/\s*\(.*\)$/, '').replace(/'/g, "\\'")}')"
+              <button onclick="openSchoolDetail(${jsArg(n.replace(/\s*\(.*\)$/, ''))})"
                 class="block text-xs mb-1 hover:text-white transition-colors text-left" style="color:${color}99">
-                ${n} →
+                ${esc(n)} →
               </button>`).join('') : '<span class="text-xs text-gray-700 italic">—</span>'}
           </div>
 
@@ -316,10 +322,10 @@ function openSchoolDetail(schoolLabel) {
         const venn = renderVennDiagram(school.label, color, overlaps);
         if (!venn) return '';
         const overlapNames = overlaps.map(o => `
-          <button onclick="openSchoolDetail('${o.school.replace(/'/g,"\\'")}')"
+          <button onclick="openSchoolDetail(${jsArg(o.school)})"
             class="text-sm font-semibold hover:text-white transition-colors"
             style="color:${(findSchoolInTaxonomy(o.school)?.domain.color) || '#888'}">
-            ${o.school}
+            ${esc(o.school)}
           </button>`).join('<span class="text-gray-700 mx-1">·</span>');
         return `
           <div>
@@ -382,13 +388,13 @@ function renderVennDiagram(primarySchool, primaryColor, overlaps) {
   const AB2    = !threeCircles ? [...setA].filter(n => has(setB,n)) : [];
 
   const chip = (name, color) =>
-    `<button onclick="searchPerson('${name.replace(/'/g,"\\'")}') "
+    `<button onclick="searchPerson(${jsArg(name)}) "
       style="display:inline-block;padding:2px 7px;border-radius:999px;font-size:10px;
              white-space:nowrap;background:${color}22;color:${color}ee;
              border:1px solid ${color}44;cursor:pointer;margin:2px;line-height:1.6;
              transition:background 0.15s"
       onmouseover="this.style.background='${color}44'"
-      onmouseout="this.style.background='${color}22'">${name}</button>`;
+      onmouseout="this.style.background='${color}22'">${esc(name)}</button>`;
 
   const MAX = 6;
   const regionHtml = (names, color) => {
@@ -411,8 +417,8 @@ function renderVennDiagram(primarySchool, primaryColor, overlaps) {
     `<text x="${x}" y="${y}" fill="${color}" font-size="11" font-weight="700"
       text-anchor="${anchor}" font-family="-apple-system,BlinkMacSystemFont,sans-serif"
       opacity="0.9" style="cursor:pointer"
-      onclick="openSchoolDetail('${name.replace(/'/g,"\\'")}')">
-      ${name}
+      onclick="openSchoolDetail(${jsArg(name)})">
+      ${esc(name)}
     </text>`;
 
   if (threeCircles) {
@@ -500,15 +506,15 @@ function renderFigureListItem(figure, color) {
     <div class="rounded-xl p-4 cursor-pointer transition-all hover:scale-[1.01]"
          style="background:${color}08;border:1px solid ${color}22"
          onmouseover="this.style.borderColor='${color}55'" onmouseout="this.style.borderColor='${color}22'"
-         onclick="searchPerson('${figure.name.replace(/'/g, "\\'")}')">
+         onclick="searchPerson(${jsArg(figure.name)})">
       <div class="flex items-start justify-between">
         <div>
-          <span class="font-semibold text-white text-sm">${figure.name}</span>
-          <span class="text-xs text-gray-500 ml-2">${years}</span>
+          <span class="font-semibold text-white text-sm">${esc(figure.name)}</span>
+          <span class="text-xs text-gray-500 ml-2">${esc(years)}</span>
         </div>
-        <span class="text-xs text-gray-600">${figure.era || ''}</span>
+        <span class="text-xs text-gray-600">${esc(figure.era)}</span>
       </div>
-      <p class="text-xs text-gray-400 mt-1 line-clamp-2">${figure.brief}</p>
+      <p class="text-xs text-gray-400 mt-1 line-clamp-2">${esc(figure.brief)}</p>
     </div>
   `;
 }
@@ -533,10 +539,10 @@ function renderSuggestions(suggestions) {
   const box = document.getElementById('suggestions');
   if (!suggestions.length) { hideSuggestions(); return; }
   box.innerHTML = suggestions.map(f => `
-    <button onclick="searchPerson('${f.name.replace(/'/g, "\\'")}')"
+    <button onclick="searchPerson(${jsArg(f.name)})"
       class="w-full text-left px-3 py-2 text-sm hover:bg-white/5 transition-colors flex items-center gap-2">
-      <span class="text-white">${f.name}</span>
-      <span class="text-xs text-gray-500 ml-auto">${f.era || ''}</span>
+      <span class="text-white">${esc(f.name)}</span>
+      <span class="text-xs text-gray-500 ml-auto">${esc(f.era)}</span>
     </button>
   `).join('');
   box.classList.remove('hidden');
@@ -553,7 +559,7 @@ async function searchPerson(name) {
   panel.innerHTML = `
     <div class="flex items-center justify-center h-48">
       <div class="text-center"><div class="spinner mb-3"></div>
-        <p class="text-sm text-gray-400">Looking up <span class="text-white">${name}</span>…</p>
+        <p class="text-sm text-gray-400">Looking up <span class="text-white">${esc(name)}</span>…</p>
       </div>
     </div>`;
 
@@ -565,7 +571,7 @@ async function searchPerson(name) {
     panel.innerHTML = `
       <div class="rounded-xl p-6 text-center" style="background:#ef444415;border:1px solid #ef444433">
         <div class="text-2xl mb-3">🔑</div>
-        <h3 class="text-white font-semibold mb-2">"${name}" isn't in the local database</h3>
+        <h3 class="text-white font-semibold mb-2">"${esc(name)}" isn't in the local database</h3>
         <p class="text-sm text-gray-400 mb-4">Set your Anthropic API key to look up anyone with AI.</p>
         <button onclick="openSettings()" class="px-4 py-2 rounded-lg text-sm font-medium text-white" style="background:#6366f1">Open Settings</button>
       </div>`;
@@ -581,7 +587,7 @@ async function searchPerson(name) {
       <div class="rounded-xl p-6 text-center" style="background:#ef444415;border:1px solid #ef444433">
         <div class="text-2xl mb-3">⚠️</div>
         <h3 class="text-white font-semibold mb-2">Lookup failed</h3>
-        <p class="text-sm text-gray-400">${e.message}</p>
+        <p class="text-sm text-gray-400">${esc(e.message)}</p>
       </div>`;
   }
 }
@@ -605,33 +611,33 @@ function renderProfile(figure) {
       <div class="flex items-start justify-between gap-4">
         <div>
           <div class="flex items-center gap-2 mb-1">
-            <h1 class="text-2xl font-bold text-white">${figure.name}</h1>
+            <h1 class="text-2xl font-bold text-white">${esc(figure.name)}</h1>
             ${isAI ? '<span class="text-xs px-2 py-0.5 rounded-full text-purple-400 border border-purple-500/30 bg-purple-500/10">✦ AI</span>' : ''}
           </div>
-          ${years ? `<p class="text-sm text-gray-500">${years} · ${figure.era || ''}</p>` : `<p class="text-sm text-gray-500">${figure.era || ''}</p>`}
+          ${years ? `<p class="text-sm text-gray-500">${esc(years)} · ${esc(figure.era)}</p>` : `<p class="text-sm text-gray-500">${esc(figure.era)}</p>`}
         </div>
         <div class="flex gap-2 flex-wrap justify-end">
           ${(figure.domains || []).map(d => `
             <span class="text-xs px-2 py-1 rounded-full font-medium"
               style="background:${DOMAIN_COLORS[d] || '#888'}22;color:${DOMAIN_COLORS[d] || '#888'};border:1px solid ${DOMAIN_COLORS[d] || '#888'}44">
-              ${d}
+              ${esc(d)}
             </span>`).join('')}
         </div>
       </div>
 
-      <p class="text-sm text-gray-300 leading-relaxed border-l-2 pl-4" style="border-color:#ffffff22">${figure.brief}</p>
+      <p class="text-sm text-gray-300 leading-relaxed border-l-2 pl-4" style="border-color:#ffffff22">${esc(figure.brief)}</p>
 
       <div>
         <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">Schools of Thought</h2>
         <div class="space-y-3">
           ${Object.entries(schoolsByDomain).map(([domain, schools]) => `
             <div>
-              <div class="text-xs text-gray-600 mb-2 font-medium">${domain}</div>
+              <div class="text-xs text-gray-600 mb-2 font-medium">${esc(domain)}</div>
               ${schools.map(s => `
                 <div class="flex items-center gap-3 mb-2">
-                  <button onclick="openSchoolDetail('${s.name.replace(/'/g, "\\'")}')"
+                  <button onclick="openSchoolDetail(${jsArg(s.name)})"
                     class="text-sm font-medium hover:text-white transition-colors text-left"
-                    style="color:${DOMAIN_COLORS[s.domain] || '#888'}">${s.name}</button>
+                    style="color:${DOMAIN_COLORS[s.domain] || '#888'}">${esc(s.name)}</button>
                   <div class="flex gap-0.5 ml-auto">
                     ${[1,2,3].map(n => `
                       <div class="w-2 h-2 rounded-full" style="background:${n <= s.confidence ? DOMAIN_COLORS[s.domain] || '#888' : '#ffffff15'}"></div>
@@ -649,9 +655,9 @@ function renderProfile(figure) {
             <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2.5">Influenced by</h2>
             <div class="flex flex-wrap gap-1.5">
               ${figure.influences.map(n => `
-                <button onclick="searchPerson('${n.replace(/'/g, "\\'")}')"
+                <button onclick="searchPerson(${jsArg(n)})"
                   class="text-xs px-2.5 py-1 rounded-full hover:text-white border border-gray-700 hover:border-gray-500 text-gray-400 transition-all">
-                  ← ${n}</button>`).join('')}
+                  ← ${esc(n)}</button>`).join('')}
             </div>
           </div>` : ''}
         ${figure.influenced?.length ? `
@@ -659,9 +665,9 @@ function renderProfile(figure) {
             <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2.5">Influenced</h2>
             <div class="flex flex-wrap gap-1.5">
               ${figure.influenced.map(n => `
-                <button onclick="searchPerson('${n.replace(/'/g, "\\'")}')"
+                <button onclick="searchPerson(${jsArg(n)})"
                   class="text-xs px-2.5 py-1 rounded-full hover:text-white border border-gray-700 hover:border-gray-500 text-gray-400 transition-all">
-                  ${n} →</button>`).join('')}
+                  ${esc(n)} →</button>`).join('')}
             </div>
           </div>` : ''}
       </div>
@@ -672,7 +678,7 @@ function renderProfile(figure) {
           <ul class="space-y-1">
             ${figure.key_works.map(w => `
               <li class="text-sm text-gray-300 flex items-start gap-2">
-                <span class="text-gray-600 mt-0.5">▪</span>${w}
+                <span class="text-gray-600 mt-0.5">▪</span>${esc(w)}
               </li>`).join('')}
           </ul>
         </div>` : ''}
@@ -693,9 +699,9 @@ function renderRelatedFigures(figure) {
       <h2 class="text-xs font-bold uppercase tracking-widest text-gray-500 mb-2.5">Related Thinkers</h2>
       <div class="flex flex-wrap gap-2">
         ${related.map(f => `
-          <button onclick="searchPerson('${f.name.replace(/'/g, "\\'")}')"
+          <button onclick="searchPerson(${jsArg(f.name)})"
             class="text-xs px-2.5 py-1 rounded-full hover:text-white border border-gray-700 hover:border-gray-500 text-gray-400 transition-all">
-            ${f.name}</button>`).join('')}
+            ${esc(f.name)}</button>`).join('')}
       </div>
     </div>`;
 }
